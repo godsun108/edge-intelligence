@@ -1412,6 +1412,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-125160",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-125160"
+        }
+      ],
+      "right": "product:TYPO3 CMS",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-125160",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-125160"
+        }
+      ],
+      "right": "vendor:TYPO3",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-125350",
       "observation_count": 1,
       "observations": [
@@ -2162,6 +2192,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-61500",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-61500"
+        }
+      ],
+      "right": "product:HTTP File Server (HFS)",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-61500",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-61500"
+        }
+      ],
+      "right": "vendor:Rejetto",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-65660",
       "observation_count": 1,
       "observations": [
@@ -2342,36 +2402,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-76461",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76461"
-        }
-      ],
-      "right": "product:Secure Email Gateway",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-76461",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76461"
-        }
-      ],
-      "right": "vendor:Cisco",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2026-76466",
       "observation_count": 1,
       "observations": [
@@ -2456,36 +2486,6 @@
         }
       ],
       "right": "vendor:Cisco",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-84869",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-84869"
-        }
-      ],
-      "right": "product:ScreenConnect",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-84869",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-84869"
-        }
-      ],
-      "right": "vendor:ConnectWise",
       "sources": [
         "CISA KEV"
       ]
@@ -3469,6 +3469,21 @@
     },
     {
       "independent_source_count": 1,
+      "left": "product:HTTP File Server (HFS)",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-61500"
+        }
+      ],
+      "right": "vendor:Rejetto",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "product:Identity Services Engine",
       "observation_count": 1,
       "observations": [
@@ -3938,31 +3953,12 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:ScreenConnect",
+      "left": "product:Secure Email Gateway",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-84869"
-        }
-      ],
-      "right": "vendor:ConnectWise",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:Secure Email Gateway",
-      "observation_count": 2,
-      "observations": [
-        {
-          "source": "CISA KEV",
           "source_id": "CVE-2026-76519"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76461"
         }
       ],
       "right": "vendor:Cisco",
@@ -4071,6 +4067,21 @@
         }
       ],
       "right": "vendor:Apache",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:TYPO3 CMS",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-125160"
+        }
+      ],
+      "right": "vendor:TYPO3",
       "sources": [
         "CISA KEV"
       ]
@@ -4966,6 +4977,11 @@
       "value": "CVE-2026-124194"
     },
     {
+      "id": "cve:CVE-2026-125160",
+      "kind": "cve",
+      "value": "CVE-2026-125160"
+    },
+    {
       "id": "cve:CVE-2026-125350",
       "kind": "cve",
       "value": "CVE-2026-125350"
@@ -5091,6 +5107,11 @@
       "value": "CVE-2026-58704"
     },
     {
+      "id": "cve:CVE-2026-61500",
+      "kind": "cve",
+      "value": "CVE-2026-61500"
+    },
+    {
       "id": "cve:CVE-2026-65660",
       "kind": "cve",
       "value": "CVE-2026-65660"
@@ -5121,11 +5142,6 @@
       "value": "CVE-2026-76460"
     },
     {
-      "id": "cve:CVE-2026-76461",
-      "kind": "cve",
-      "value": "CVE-2026-76461"
-    },
-    {
       "id": "cve:CVE-2026-76466",
       "kind": "cve",
       "value": "CVE-2026-76466"
@@ -5139,11 +5155,6 @@
       "id": "cve:CVE-2026-76519",
       "kind": "cve",
       "value": "CVE-2026-76519"
-    },
-    {
-      "id": "cve:CVE-2026-84869",
-      "kind": "cve",
-      "value": "CVE-2026-84869"
     },
     {
       "id": "cve:CVE-2026-85102",
@@ -5366,6 +5377,11 @@
       "value": "GeoServer"
     },
     {
+      "id": "product:HTTP File Server (HFS)",
+      "kind": "product",
+      "value": "HTTP File Server (HFS)"
+    },
+    {
       "id": "product:Identity Services Engine",
       "kind": "product",
       "value": "Identity Services Engine"
@@ -5476,11 +5492,6 @@
       "value": "RouterOS"
     },
     {
-      "id": "product:ScreenConnect",
-      "kind": "product",
-      "value": "ScreenConnect"
-    },
-    {
       "id": "product:Secure Email Gateway",
       "kind": "product",
       "value": "Secure Email Gateway"
@@ -5519,6 +5530,11 @@
       "id": "product:Struts",
       "kind": "product",
       "value": "Struts"
+    },
+    {
+      "id": "product:TYPO3 CMS",
+      "kind": "product",
+      "value": "TYPO3 CMS"
     },
     {
       "id": "product:UnrealIRCd",
@@ -5644,11 +5660,6 @@
       "id": "vendor:Collabora",
       "kind": "vendor",
       "value": "Collabora"
-    },
-    {
-      "id": "vendor:ConnectWise",
-      "kind": "vendor",
-      "value": "ConnectWise"
     },
     {
       "id": "vendor:Danfoss",
@@ -5796,6 +5807,11 @@
       "value": "Project MONAI"
     },
     {
+      "id": "vendor:Rejetto",
+      "kind": "vendor",
+      "value": "Rejetto"
+    },
+    {
       "id": "vendor:SAP",
       "kind": "vendor",
       "value": "SAP"
@@ -5824,6 +5840,11 @@
       "id": "vendor:Synology",
       "kind": "vendor",
       "value": "Synology"
+    },
+    {
+      "id": "vendor:TYPO3",
+      "kind": "vendor",
+      "value": "TYPO3"
     },
     {
       "id": "vendor:UnrealIRCd",
