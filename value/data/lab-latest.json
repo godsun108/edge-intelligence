@@ -14,16 +14,16 @@
       "CISA KEV:CVE-2025-39682"
     ],
     "newest_first": [
-      "Federal Register:2026-24615",
-      "Federal Register:2026-24614",
-      "Federal Register:2026-24581",
-      "Federal Register:2026-24574",
-      "Federal Register:2026-24572",
-      "Federal Register:2026-24570",
-      "Federal Register:2026-24560",
-      "Federal Register:2026-24559",
-      "Federal Register:2026-24558",
-      "Federal Register:2026-24557"
+      "Federal Register:2026-24698",
+      "Federal Register:2026-24693",
+      "Federal Register:2026-24692",
+      "Federal Register:2026-24691",
+      "Federal Register:2026-24690",
+      "Federal Register:2026-24689",
+      "Federal Register:2026-24680",
+      "Federal Register:2026-24678",
+      "Federal Register:2026-24677",
+      "Federal Register:2026-24676"
     ],
     "source_order": [
       "CISA KEV:CVE-2015-3306",
@@ -38,18 +38,18 @@
       "CISA KEV:CVE-2025-39682"
     ]
   },
-  "candidate_count": 511,
+  "candidate_count": 512,
   "candidates": [
     {
       "factors": {
-        "actionability": 0.1,
-        "consequence": 0.15,
+        "actionability": 0.3,
+        "consequence": 0.75,
         "novelty": 1.0,
-        "relevance": 0.84,
+        "relevance": 0.12,
         "reliability": 0.85,
-        "time_advantage": 0.15
+        "time_advantage": 0.6
       },
-      "id": "Grants.gov:359020",
+      "id": "CISA KEV:CVE-2026-87887",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -58,21 +58,21 @@
         "uncertainty": 0.1
       },
       "penalty_multiplier": 0.935,
-      "positive_signal": 0.5253,
+      "positive_signal": 0.5679,
       "reliability_gate": 0.8875,
-      "value_score": 43.59,
+      "value_score": 47.13,
       "version": "edge.value.v0.1"
     },
     {
       "factors": {
         "actionability": 0.1,
-        "consequence": 0.15,
+        "consequence": 0.0024999999999999467,
         "novelty": 1.0,
-        "relevance": 0.84,
+        "relevance": 0.34,
         "reliability": 0.85,
         "time_advantage": 0.15
       },
-      "id": "Grants.gov:359970",
+      "id": "USGS:ci41584824",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -81,9 +81,9 @@
         "uncertainty": 0.1
       },
       "penalty_multiplier": 0.935,
-      "positive_signal": 0.5253,
+      "positive_signal": 0.3858,
       "reliability_gate": 0.8875,
-      "value_score": 43.59,
+      "value_score": 32.01,
       "version": "edge.value.v0.1"
     },
     {
@@ -119,29 +119,6 @@
         "time_advantage": 0.85
       },
       "id": "CISA KEV:CVE-2026-133311",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.75,
-        "manipulation_risk": 0.05,
-        "noise": 0.1,
-        "uncertainty": 0.1
-      },
-      "penalty_multiplier": 0.7475,
-      "positive_signal": 0.424,
-      "reliability_gate": 0.8875,
-      "value_score": 28.13,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.3,
-        "consequence": 0.75,
-        "novelty": 0.05,
-        "relevance": 0.0,
-        "reliability": 0.85,
-        "time_advantage": 0.85
-      },
-      "id": "CISA KEV:CVE-2026-61500",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.75,
@@ -1774,6 +1751,29 @@
         "reliability": 0.85,
         "time_advantage": 0.6
       },
+      "id": "CISA KEV:CVE-2026-61500",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.75,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.7475,
+      "positive_signal": 0.399,
+      "reliability_gate": 0.8875,
+      "value_score": 26.47,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 0.05,
+        "relevance": 0.0,
+        "reliability": 0.85,
+        "time_advantage": 0.6
+      },
       "id": "CISA KEV:CVE-2026-65660",
       "meaning": "attention_priority_only",
       "penalties": {
@@ -2005,29 +2005,6 @@
         "time_advantage": 0.6
       },
       "id": "CISA KEV:CVE-2026-86950",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.75,
-        "manipulation_risk": 0.05,
-        "noise": 0.1,
-        "uncertainty": 0.1
-      },
-      "penalty_multiplier": 0.7475,
-      "positive_signal": 0.399,
-      "reliability_gate": 0.8875,
-      "value_score": 26.47,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.3,
-        "consequence": 0.75,
-        "novelty": 0.05,
-        "relevance": 0.0,
-        "reliability": 0.85,
-        "time_advantage": 0.6
-      },
-      "id": "CISA KEV:CVE-2026-87886",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.75,
@@ -5546,53 +5523,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24507",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.0,
-        "manipulation_risk": 0.4,
-        "noise": 0.1,
-        "uncertainty": 0.5
-      },
-      "penalty_multiplier": 0.725,
-      "positive_signal": 0.3711,
-      "reliability_gate": 0.5125,
-      "value_score": 13.79,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.1,
-        "consequence": 0.15,
-        "novelty": 1.0,
-        "relevance": 0.48,
-        "reliability": 0.35,
-        "time_advantage": 0.15
-      },
-      "id": "Federal Register:2026-24508",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.0,
-        "manipulation_risk": 0.4,
-        "noise": 0.1,
-        "uncertainty": 0.5
-      },
-      "penalty_multiplier": 0.725,
-      "positive_signal": 0.3711,
-      "reliability_gate": 0.5125,
-      "value_score": 13.79,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.1,
-        "consequence": 0.15,
-        "novelty": 1.0,
-        "relevance": 0.48,
-        "reliability": 0.35,
-        "time_advantage": 0.15
-      },
-      "id": "Federal Register:2026-24541",
+      "id": "Federal Register:2026-24578",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5615,7 +5546,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24471",
+      "id": "Federal Register:2026-24577",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5638,7 +5569,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24474",
+      "id": "Federal Register:2026-24606",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5661,7 +5592,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24486",
+      "id": "Federal Register:2026-24607",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5684,7 +5615,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24487",
+      "id": "Federal Register:2026-24608",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5707,7 +5638,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24495",
+      "id": "Federal Register:2026-24609",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5730,7 +5661,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24497",
+      "id": "Federal Register:2026-24610",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5753,7 +5684,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24503",
+      "id": "Federal Register:2026-24627",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5776,7 +5707,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24513",
+      "id": "Federal Register:2026-24630",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5799,7 +5730,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24514",
+      "id": "Federal Register:2026-24635",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5822,7 +5753,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24524",
+      "id": "Federal Register:2026-24636",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5845,7 +5776,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24525",
+      "id": "Federal Register:2026-24643",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -5868,122 +5799,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24532",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.0,
-        "manipulation_risk": 0.4,
-        "noise": 0.1,
-        "uncertainty": 0.5
-      },
-      "penalty_multiplier": 0.725,
-      "positive_signal": 0.3579,
-      "reliability_gate": 0.5125,
-      "value_score": 13.3,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.1,
-        "consequence": 0.15,
-        "novelty": 1.0,
-        "relevance": 0.42,
-        "reliability": 0.35,
-        "time_advantage": 0.15
-      },
-      "id": "Federal Register:2026-24533",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.0,
-        "manipulation_risk": 0.4,
-        "noise": 0.1,
-        "uncertainty": 0.5
-      },
-      "penalty_multiplier": 0.725,
-      "positive_signal": 0.3579,
-      "reliability_gate": 0.5125,
-      "value_score": 13.3,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.1,
-        "consequence": 0.15,
-        "novelty": 1.0,
-        "relevance": 0.42,
-        "reliability": 0.35,
-        "time_advantage": 0.15
-      },
-      "id": "Federal Register:2026-24534",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.0,
-        "manipulation_risk": 0.4,
-        "noise": 0.1,
-        "uncertainty": 0.5
-      },
-      "penalty_multiplier": 0.725,
-      "positive_signal": 0.3579,
-      "reliability_gate": 0.5125,
-      "value_score": 13.3,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.1,
-        "consequence": 0.15,
-        "novelty": 1.0,
-        "relevance": 0.42,
-        "reliability": 0.35,
-        "time_advantage": 0.15
-      },
-      "id": "Federal Register:2026-24540",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.0,
-        "manipulation_risk": 0.4,
-        "noise": 0.1,
-        "uncertainty": 0.5
-      },
-      "penalty_multiplier": 0.725,
-      "positive_signal": 0.3579,
-      "reliability_gate": 0.5125,
-      "value_score": 13.3,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.1,
-        "consequence": 0.15,
-        "novelty": 1.0,
-        "relevance": 0.42,
-        "reliability": 0.35,
-        "time_advantage": 0.15
-      },
-      "id": "Federal Register:2026-24547",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.0,
-        "manipulation_risk": 0.4,
-        "noise": 0.1,
-        "uncertainty": 0.5
-      },
-      "penalty_multiplier": 0.725,
-      "positive_signal": 0.3579,
-      "reliability_gate": 0.5125,
-      "value_score": 13.3,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.1,
-        "consequence": 0.15,
-        "novelty": 1.0,
-        "relevance": 0.42,
-        "reliability": 0.35,
-        "time_advantage": 0.15
-      },
-      "id": "Federal Register:2026-24554",
+      "id": "Federal Register:2026-24650",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -6834,6 +6650,29 @@
         "reliability": 0.85,
         "time_advantage": 0.15
       },
+      "id": "Grants.gov:359020",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.75,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.7475,
+      "positive_signal": 0.198,
+      "reliability_gate": 0.8875,
+      "value_score": 13.14,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.1,
+        "consequence": 0.15,
+        "novelty": 0.05,
+        "relevance": 0.0,
+        "reliability": 0.85,
+        "time_advantage": 0.15
+      },
       "id": "Grants.gov:359063",
       "meaning": "attention_priority_only",
       "penalties": {
@@ -7456,6 +7295,29 @@
         "time_advantage": 0.15
       },
       "id": "Grants.gov:359894",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.75,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.7475,
+      "positive_signal": 0.198,
+      "reliability_gate": 0.8875,
+      "value_score": 13.14,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.1,
+        "consequence": 0.15,
+        "novelty": 0.05,
+        "relevance": 0.0,
+        "reliability": 0.85,
+        "time_advantage": 0.15
+      },
+      "id": "Grants.gov:359970",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.75,
@@ -9962,7 +9824,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24462",
+      "id": "Federal Register:2026-24579",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -9985,7 +9847,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24463",
+      "id": "Federal Register:2026-24580",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10008,7 +9870,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24464",
+      "id": "Federal Register:2026-24582",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10031,7 +9893,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24465",
+      "id": "Federal Register:2026-24583",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10054,7 +9916,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24466",
+      "id": "Federal Register:2026-24584",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10077,7 +9939,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24467",
+      "id": "Federal Register:2026-24585",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10100,7 +9962,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24468",
+      "id": "Federal Register:2026-24586",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10123,7 +9985,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24469",
+      "id": "Federal Register:2026-24587",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10146,7 +10008,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24470",
+      "id": "Federal Register:2026-24588",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10169,7 +10031,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24472",
+      "id": "Federal Register:2026-24589",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10192,7 +10054,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24473",
+      "id": "Federal Register:2026-24590",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10215,7 +10077,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24475",
+      "id": "Federal Register:2026-24591",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10238,7 +10100,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24476",
+      "id": "Federal Register:2026-24592",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10261,7 +10123,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24477",
+      "id": "Federal Register:2026-24593",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10284,7 +10146,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24478",
+      "id": "Federal Register:2026-24594",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10307,7 +10169,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24479",
+      "id": "Federal Register:2026-24595",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10330,7 +10192,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24480",
+      "id": "Federal Register:2026-24596",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10353,7 +10215,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24481",
+      "id": "Federal Register:2026-24597",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10376,7 +10238,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24482",
+      "id": "Federal Register:2026-24598",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10399,7 +10261,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24483",
+      "id": "Federal Register:2026-24599",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10422,7 +10284,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24484",
+      "id": "Federal Register:2026-24600",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10445,7 +10307,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24485",
+      "id": "Federal Register:2026-24601",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10468,7 +10330,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24488",
+      "id": "Federal Register:2026-24602",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10491,7 +10353,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24489",
+      "id": "Federal Register:2026-24603",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10514,7 +10376,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24490",
+      "id": "Federal Register:2026-24604",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10537,7 +10399,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24491",
+      "id": "Federal Register:2026-24605",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10560,7 +10422,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24492",
+      "id": "Federal Register:2026-24611",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10583,7 +10445,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24493",
+      "id": "Federal Register:2026-24612",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10606,7 +10468,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24494",
+      "id": "Federal Register:2026-24613",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10629,7 +10491,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24496",
+      "id": "Federal Register:2026-24616",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10652,7 +10514,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24501",
+      "id": "Federal Register:2026-24617",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10675,7 +10537,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24502",
+      "id": "Federal Register:2026-24618",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10698,7 +10560,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24504",
+      "id": "Federal Register:2026-24620",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10721,7 +10583,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24505",
+      "id": "Federal Register:2026-24621",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10744,7 +10606,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24506",
+      "id": "Federal Register:2026-24624",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10767,7 +10629,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24509",
+      "id": "Federal Register:2026-24625",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10790,7 +10652,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24510",
+      "id": "Federal Register:2026-24626",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10813,7 +10675,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24511",
+      "id": "Federal Register:2026-24628",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10836,7 +10698,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24512",
+      "id": "Federal Register:2026-24629",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10859,7 +10721,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24515",
+      "id": "Federal Register:2026-24631",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10882,7 +10744,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24516",
+      "id": "Federal Register:2026-24632",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10905,7 +10767,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24517",
+      "id": "Federal Register:2026-24633",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10928,7 +10790,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24518",
+      "id": "Federal Register:2026-24634",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10951,7 +10813,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24519",
+      "id": "Federal Register:2026-24637",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10974,7 +10836,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24520",
+      "id": "Federal Register:2026-24638",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -10997,7 +10859,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24521",
+      "id": "Federal Register:2026-24639",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11020,7 +10882,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24522",
+      "id": "Federal Register:2026-24640",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11043,7 +10905,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24526",
+      "id": "Federal Register:2026-24641",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11066,7 +10928,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24527",
+      "id": "Federal Register:2026-24642",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11089,7 +10951,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24528",
+      "id": "Federal Register:2026-24644",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11112,7 +10974,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24529",
+      "id": "Federal Register:2026-24645",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11135,7 +10997,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24530",
+      "id": "Federal Register:2026-24646",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11158,7 +11020,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24531",
+      "id": "Federal Register:2026-24647",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11181,7 +11043,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24535",
+      "id": "Federal Register:2026-24648",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11204,7 +11066,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24536",
+      "id": "Federal Register:2026-24649",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11227,7 +11089,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24537",
+      "id": "Federal Register:2026-24651",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11250,7 +11112,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24538",
+      "id": "Federal Register:2026-24652",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11273,7 +11135,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24542",
+      "id": "Federal Register:2026-24654",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11296,7 +11158,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24543",
+      "id": "Federal Register:2026-24655",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11319,7 +11181,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24544",
+      "id": "Federal Register:2026-24656",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11342,7 +11204,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24545",
+      "id": "Federal Register:2026-24657",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11365,7 +11227,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24546",
+      "id": "Federal Register:2026-24658",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11388,7 +11250,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24548",
+      "id": "Federal Register:2026-24659",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11411,7 +11273,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24549",
+      "id": "Federal Register:2026-24660",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11434,7 +11296,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24550",
+      "id": "Federal Register:2026-24663",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11457,7 +11319,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24551",
+      "id": "Federal Register:2026-24664",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11480,7 +11342,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24552",
+      "id": "Federal Register:2026-24665",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11503,7 +11365,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24553",
+      "id": "Federal Register:2026-24666",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11526,7 +11388,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24555",
+      "id": "Federal Register:2026-24667",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11549,7 +11411,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24556",
+      "id": "Federal Register:2026-24668",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11572,7 +11434,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24557",
+      "id": "Federal Register:2026-24669",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11595,7 +11457,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24558",
+      "id": "Federal Register:2026-24670",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11618,7 +11480,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24559",
+      "id": "Federal Register:2026-24671",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11641,7 +11503,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24560",
+      "id": "Federal Register:2026-24672",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11664,7 +11526,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24570",
+      "id": "Federal Register:2026-24673",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11687,7 +11549,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24572",
+      "id": "Federal Register:2026-24674",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11710,7 +11572,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24574",
+      "id": "Federal Register:2026-24675",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11733,7 +11595,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24581",
+      "id": "Federal Register:2026-24676",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11756,7 +11618,7 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24614",
+      "id": "Federal Register:2026-24677",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11779,7 +11641,168 @@
         "reliability": 0.35,
         "time_advantage": 0.15
       },
-      "id": "Federal Register:2026-24615",
+      "id": "Federal Register:2026-24678",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.4,
+        "noise": 0.1,
+        "uncertainty": 0.5
+      },
+      "penalty_multiplier": 0.725,
+      "positive_signal": 0.2919,
+      "reliability_gate": 0.5125,
+      "value_score": 10.85,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.1,
+        "consequence": 0.15,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.35,
+        "time_advantage": 0.15
+      },
+      "id": "Federal Register:2026-24680",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.4,
+        "noise": 0.1,
+        "uncertainty": 0.5
+      },
+      "penalty_multiplier": 0.725,
+      "positive_signal": 0.2919,
+      "reliability_gate": 0.5125,
+      "value_score": 10.85,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.1,
+        "consequence": 0.15,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.35,
+        "time_advantage": 0.15
+      },
+      "id": "Federal Register:2026-24689",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.4,
+        "noise": 0.1,
+        "uncertainty": 0.5
+      },
+      "penalty_multiplier": 0.725,
+      "positive_signal": 0.2919,
+      "reliability_gate": 0.5125,
+      "value_score": 10.85,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.1,
+        "consequence": 0.15,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.35,
+        "time_advantage": 0.15
+      },
+      "id": "Federal Register:2026-24690",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.4,
+        "noise": 0.1,
+        "uncertainty": 0.5
+      },
+      "penalty_multiplier": 0.725,
+      "positive_signal": 0.2919,
+      "reliability_gate": 0.5125,
+      "value_score": 10.85,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.1,
+        "consequence": 0.15,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.35,
+        "time_advantage": 0.15
+      },
+      "id": "Federal Register:2026-24691",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.4,
+        "noise": 0.1,
+        "uncertainty": 0.5
+      },
+      "penalty_multiplier": 0.725,
+      "positive_signal": 0.2919,
+      "reliability_gate": 0.5125,
+      "value_score": 10.85,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.1,
+        "consequence": 0.15,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.35,
+        "time_advantage": 0.15
+      },
+      "id": "Federal Register:2026-24692",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.4,
+        "noise": 0.1,
+        "uncertainty": 0.5
+      },
+      "penalty_multiplier": 0.725,
+      "positive_signal": 0.2919,
+      "reliability_gate": 0.5125,
+      "value_score": 10.85,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.1,
+        "consequence": 0.15,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.35,
+        "time_advantage": 0.15
+      },
+      "id": "Federal Register:2026-24693",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.4,
+        "noise": 0.1,
+        "uncertainty": 0.5
+      },
+      "penalty_multiplier": 0.725,
+      "positive_signal": 0.2919,
+      "reliability_gate": 0.5125,
+      "value_score": 10.85,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.1,
+        "consequence": 0.15,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.35,
+        "time_advantage": 0.15
+      },
+      "id": "Federal Register:2026-24698",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -11794,7 +11817,7 @@
       "version": "edge.value.v0.1"
     }
   ],
-  "generated_at": "2026-12-03T16:37:57.523730+00:00",
+  "generated_at": "2026-12-04T09:11:14.125762+00:00",
   "input_schema": "edge.radar.snapshot.v1",
   "rules": {
     "no_final_test_tuning": true,
@@ -11804,7 +11827,9 @@
   },
   "schema": "edge.value.lab.freeze.v0.1",
   "semantics": "prospective measurement artifact; not an attention queue or instruction",
-  "value_selected": [],
+  "value_selected": [
+    "CISA KEV:CVE-2026-87887"
+  ],
   "value_threshold": 45.0,
   "value_version": "edge.value.v0.1"
 }

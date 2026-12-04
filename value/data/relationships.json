@@ -2552,27 +2552,27 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-87886",
+      "left": "cve:CVE-2026-87887",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-87886"
+          "source_id": "CVE-2026-87887"
         }
       ],
-      "right": "product:Backup",
+      "right": "product:Acronis Backup",
       "sources": [
         "CISA KEV"
       ]
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-87886",
+      "left": "cve:CVE-2026-87887",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-87886"
+          "source_id": "CVE-2026-87887"
         }
       ],
       "right": "vendor:Acronis",
@@ -3055,6 +3055,21 @@
     },
     {
       "independent_source_count": 1,
+      "left": "product:Acronis Backup",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-87887"
+        }
+      ],
+      "right": "vendor:Acronis",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "product:AhsayCBS",
       "observation_count": 2,
       "observations": [
@@ -3143,21 +3158,6 @@
         }
       ],
       "right": "vendor:ISC",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:Backup",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-87886"
-        }
-      ],
-      "right": "vendor:Acronis",
       "sources": [
         "CISA KEV"
       ]
@@ -5167,9 +5167,9 @@
       "value": "CVE-2026-86950"
     },
     {
-      "id": "cve:CVE-2026-87886",
+      "id": "cve:CVE-2026-87887",
       "kind": "cve",
-      "value": "CVE-2026-87886"
+      "value": "CVE-2026-87887"
     },
     {
       "id": "cve:CVE-2026-87902",
@@ -5252,6 +5252,11 @@
       "value": "AK-SM 800A Series"
     },
     {
+      "id": "product:Acronis Backup",
+      "kind": "product",
+      "value": "Acronis Backup"
+    },
+    {
       "id": "product:AhsayCBS",
       "kind": "product",
       "value": "AhsayCBS"
@@ -5280,11 +5285,6 @@
       "id": "product:BIND",
       "kind": "product",
       "value": "BIND"
-    },
-    {
-      "id": "product:Backup",
-      "kind": "product",
-      "value": "Backup"
     },
     {
       "id": "product:Barracuda Email Security Gateway (ESG)",
