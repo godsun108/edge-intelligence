@@ -302,36 +302,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2025-39682",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2025-39682"
-        }
-      ],
-      "right": "product:Kernel",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2025-39682",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2025-39682"
-        }
-      ],
-      "right": "vendor:Linux",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2025-39964",
       "observation_count": 1,
       "observations": [
@@ -1892,6 +1862,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-139934",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-139934"
+        }
+      ],
+      "right": "product:Azure API Management (APIM)",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-139934",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-139934"
+        }
+      ],
+      "right": "vendor:Microsoft",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-19868",
       "observation_count": 1,
       "observations": [
@@ -2162,36 +2162,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-58704",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-58704"
-        }
-      ],
-      "right": "product:Pixel",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-58704",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-58704"
-        }
-      ],
-      "right": "vendor:Google",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2026-61500",
       "observation_count": 1,
       "observations": [
@@ -2372,36 +2342,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-76460",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76460"
-        }
-      ],
-      "right": "product:Identity Services Engine",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-76460",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76460"
-        }
-      ],
-      "right": "vendor:Cisco",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2026-76466",
       "observation_count": 1,
       "observations": [
@@ -2486,6 +2426,66 @@
         }
       ],
       "right": "vendor:Cisco",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-80325",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-80325"
+        }
+      ],
+      "right": "product:PingIDM",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-80325",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-80325"
+        }
+      ],
+      "right": "vendor:Ping Identity",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-80326",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-80326"
+        }
+      ],
+      "right": "product:PingIDM",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-80326",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-80326"
+        }
+      ],
+      "right": "vendor:Ping Identity",
       "sources": [
         "CISA KEV"
       ]
@@ -3134,6 +3134,21 @@
     },
     {
       "independent_source_count": 1,
+      "left": "product:Azure API Management (APIM)",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-139934"
+        }
+      ],
+      "right": "vendor:Microsoft",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "product:BIG-IP APM",
       "observation_count": 1,
       "observations": [
@@ -3484,21 +3499,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:Identity Services Engine",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76460"
-        }
-      ],
-      "right": "vendor:Cisco",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "product:Juniper Session Smart Conductor and Session Smart Router",
       "observation_count": 1,
       "observations": [
@@ -3515,7 +3515,7 @@
     {
       "independent_source_count": 1,
       "left": "product:Kernel",
-      "observation_count": 4,
+      "observation_count": 3,
       "observations": [
         {
           "source": "CISA KEV",
@@ -3528,10 +3528,6 @@
         {
           "source": "CISA KEV",
           "source_id": "CVE-2026-53266"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2025-39682"
         }
       ],
       "right": "vendor:Linux",
@@ -3848,15 +3844,19 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:Pixel",
-      "observation_count": 1,
+      "left": "product:PingIDM",
+      "observation_count": 2,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-58704"
+          "source_id": "CVE-2026-80325"
+        },
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-80326"
         }
       ],
-      "right": "vendor:Google",
+      "right": "vendor:Ping Identity",
       "sources": [
         "CISA KEV"
       ]
@@ -4792,11 +4792,6 @@
       "value": "CVE-2024-27834"
     },
     {
-      "id": "cve:CVE-2025-39682",
-      "kind": "cve",
-      "value": "CVE-2025-39682"
-    },
-    {
       "id": "cve:CVE-2025-39964",
       "kind": "cve",
       "value": "CVE-2025-39964"
@@ -5057,6 +5052,11 @@
       "value": "CVE-2026-136716"
     },
     {
+      "id": "cve:CVE-2026-139934",
+      "kind": "cve",
+      "value": "CVE-2026-139934"
+    },
+    {
       "id": "cve:CVE-2026-19868",
       "kind": "cve",
       "value": "CVE-2026-19868"
@@ -5102,11 +5102,6 @@
       "value": "CVE-2026-5430"
     },
     {
-      "id": "cve:CVE-2026-58704",
-      "kind": "cve",
-      "value": "CVE-2026-58704"
-    },
-    {
       "id": "cve:CVE-2026-61500",
       "kind": "cve",
       "value": "CVE-2026-61500"
@@ -5137,11 +5132,6 @@
       "value": "CVE-2026-76418"
     },
     {
-      "id": "cve:CVE-2026-76460",
-      "kind": "cve",
-      "value": "CVE-2026-76460"
-    },
-    {
       "id": "cve:CVE-2026-76466",
       "kind": "cve",
       "value": "CVE-2026-76466"
@@ -5155,6 +5145,16 @@
       "id": "cve:CVE-2026-76519",
       "kind": "cve",
       "value": "CVE-2026-76519"
+    },
+    {
+      "id": "cve:CVE-2026-80325",
+      "kind": "cve",
+      "value": "CVE-2026-80325"
+    },
+    {
+      "id": "cve:CVE-2026-80326",
+      "kind": "cve",
+      "value": "CVE-2026-80326"
     },
     {
       "id": "cve:CVE-2026-85102",
@@ -5277,6 +5277,11 @@
       "value": "Axis"
     },
     {
+      "id": "product:Azure API Management (APIM)",
+      "kind": "product",
+      "value": "Azure API Management (APIM)"
+    },
+    {
       "id": "product:BIG-IP APM",
       "kind": "product",
       "value": "BIG-IP APM"
@@ -5382,11 +5387,6 @@
       "value": "HTTP File Server (HFS)"
     },
     {
-      "id": "product:Identity Services Engine",
-      "kind": "product",
-      "value": "Identity Services Engine"
-    },
-    {
       "id": "product:Juniper Session Smart Conductor and Session Smart Router",
       "kind": "product",
       "value": "Juniper Session Smart Conductor and Session Smart Router"
@@ -5457,9 +5457,9 @@
       "value": "PHP"
     },
     {
-      "id": "product:Pixel",
+      "id": "product:PingIDM",
       "kind": "product",
-      "value": "Pixel"
+      "value": "PingIDM"
     },
     {
       "id": "product:ProFTPD",
@@ -5790,6 +5790,11 @@
       "id": "vendor:Perforce",
       "kind": "vendor",
       "value": "Perforce"
+    },
+    {
+      "id": "vendor:Ping Identity",
+      "kind": "vendor",
+      "value": "Ping Identity"
     },
     {
       "id": "vendor:Plex",
