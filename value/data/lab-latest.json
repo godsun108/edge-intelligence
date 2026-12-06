@@ -38,7 +38,7 @@
       "CISA KEV:CVE-2025-39964"
     ]
   },
-  "candidate_count": 508,
+  "candidate_count": 507,
   "candidates": [
     {
       "factors": {
@@ -9404,29 +9404,6 @@
     {
       "factors": {
         "actionability": 0.1,
-        "consequence": 0.0,
-        "novelty": 0.05,
-        "relevance": 0.0,
-        "reliability": 0.85,
-        "time_advantage": 0.15
-      },
-      "id": "USGS:ci41582168",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.75,
-        "manipulation_risk": 0.05,
-        "noise": 0.1,
-        "uncertainty": 0.1
-      },
-      "penalty_multiplier": 0.7475,
-      "positive_signal": 0.168,
-      "reliability_gate": 0.8875,
-      "value_score": 11.15,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.1,
         "consequence": 0.15,
         "novelty": 0.05,
         "relevance": 0.0,
@@ -11725,7 +11702,7 @@
       "version": "edge.value.v0.1"
     }
   ],
-  "generated_at": "2026-12-06T00:10:32.039153+00:00",
+  "generated_at": "2026-12-06T07:42:23.473007+00:00",
   "input_schema": "edge.radar.snapshot.v1",
   "rules": {
     "no_final_test_tuning": true,
