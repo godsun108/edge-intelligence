@@ -1892,6 +1892,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-145693",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-145693"
+        }
+      ],
+      "right": "product:Exchange Server",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-145693",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-145693"
+        }
+      ],
+      "right": "vendor:Microsoft",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-19868",
       "observation_count": 1,
       "observations": [
@@ -2096,36 +2126,6 @@
         }
       ],
       "right": "vendor:Adobe",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-53266",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-53266"
-        }
-      ],
-      "right": "product:Kernel",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-53266",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-53266"
-        }
-      ],
-      "right": "vendor:Linux",
       "sources": [
         "CISA KEV"
       ]
@@ -3390,6 +3390,21 @@
     },
     {
       "independent_source_count": 1,
+      "left": "product:Exchange Server",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-145693"
+        }
+      ],
+      "right": "vendor:Microsoft",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "product:Expressway Series",
       "observation_count": 1,
       "observations": [
@@ -3515,7 +3530,7 @@
     {
       "independent_source_count": 1,
       "left": "product:Kernel",
-      "observation_count": 3,
+      "observation_count": 2,
       "observations": [
         {
           "source": "CISA KEV",
@@ -3524,10 +3539,6 @@
         {
           "source": "CISA KEV",
           "source_id": "CVE-2025-39964"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-53266"
         }
       ],
       "right": "vendor:Linux",
@@ -5057,6 +5068,11 @@
       "value": "CVE-2026-139934"
     },
     {
+      "id": "cve:CVE-2026-145693",
+      "kind": "cve",
+      "value": "CVE-2026-145693"
+    },
+    {
       "id": "cve:CVE-2026-19868",
       "kind": "cve",
       "value": "CVE-2026-19868"
@@ -5090,11 +5106,6 @@
       "id": "cve:CVE-2026-48356",
       "kind": "cve",
       "value": "CVE-2026-48356"
-    },
-    {
-      "id": "cve:CVE-2026-53266",
-      "kind": "cve",
-      "value": "CVE-2026-53266"
     },
     {
       "id": "cve:CVE-2026-5430",
@@ -5350,6 +5361,11 @@
       "id": "product:Docs",
       "kind": "product",
       "value": "Docs"
+    },
+    {
+      "id": "product:Exchange Server",
+      "kind": "product",
+      "value": "Exchange Server"
     },
     {
       "id": "product:Expressway Series",
