@@ -1,13 +1,274 @@
 {
   "attention_budget": 10,
-  "eligible": 0,
-  "evaluated": 503,
-  "input_generated_at": "2026-12-10T09:44:33.136819+00:00",
+  "eligible": 5,
+  "evaluated": 502,
+  "input_generated_at": "2026-12-11T03:34:08.156297+00:00",
   "input_schema": "edge.radar.snapshot.v1",
-  "items": [],
+  "items": [
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "2 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-105519",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-10",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-11T03:34:08.156297+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-105519",
+        "title": "CVE-2026-105519 \u2014 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105519"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "2 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-136858",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-10",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-11T03:34:08.156297+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-136858",
+        "title": "CVE-2026-136858 \u2014 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136858"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "2 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-147577",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-10",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-11T03:34:08.156297+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-147577",
+        "title": "CVE-2026-147577 \u2014 Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-147577"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "13 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.6
+      },
+      "id": "CISA KEV:CVE-2026-0342",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-10",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-11T03:34:08.156297+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-0342",
+        "title": "CVE-2026-0342 \u2014 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5679,
+      "reliability_gate": 0.8875,
+      "value_score": 47.13,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=changed"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "1 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 0.75,
+        "relevance": 0.16,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-142748",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-09",
+        "radar_change": "changed",
+        "retrieved_at": "2026-12-11T03:34:08.156297+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-142748",
+        "title": "CVE-2026-142748 \u2014 Microsoft .NET Framework Code Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142748"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5642,
+      "reliability_gate": 0.8875,
+      "value_score": 46.82,
+      "version": "edge.value.v0.1"
+    }
+  ],
   "schema": "edge.value.queue.v0.1",
   "semantics": "machine-derived attention queue; human verification required",
-  "state": "NO_SIGNAL",
+  "state": "SIGNAL",
   "suppressed_above_threshold": 0,
   "threshold": 45.0
 }
