@@ -1982,6 +1982,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-140097",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-140097"
+        }
+      ],
+      "right": "product:Vite",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-140097",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-140097"
+        }
+      ],
+      "right": "vendor:Vite",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-142748",
       "observation_count": 1,
       "observations": [
@@ -2426,36 +2456,6 @@
         }
       ],
       "right": "vendor:Rejetto",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-67279",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-67279"
-        }
-      ],
-      "right": "product:RouterOS",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-67279",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-67279"
-        }
-      ],
-      "right": "vendor:MikroTik",
       "sources": [
         "CISA KEV"
       ]
@@ -3941,21 +3941,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:RouterOS",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-67279"
-        }
-      ],
-      "right": "vendor:MikroTik",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "product:Secure Email Gateway",
       "observation_count": 2,
       "observations": [
@@ -4149,6 +4134,21 @@
         }
       ],
       "right": "vendor:Arista",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:Vite",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-140097"
+        }
+      ],
+      "right": "vendor:Vite",
       "sources": [
         "CISA KEV"
       ]
@@ -5094,6 +5094,11 @@
       "value": "CVE-2026-139934"
     },
     {
+      "id": "cve:CVE-2026-140097",
+      "kind": "cve",
+      "value": "CVE-2026-140097"
+    },
+    {
       "id": "cve:CVE-2026-142748",
       "kind": "cve",
       "value": "CVE-2026-142748"
@@ -5167,11 +5172,6 @@
       "id": "cve:CVE-2026-61500",
       "kind": "cve",
       "value": "CVE-2026-61500"
-    },
-    {
-      "id": "cve:CVE-2026-67279",
-      "kind": "cve",
-      "value": "CVE-2026-67279"
     },
     {
       "id": "cve:CVE-2026-76418",
@@ -5524,11 +5524,6 @@
       "value": "Roller"
     },
     {
-      "id": "product:RouterOS",
-      "kind": "product",
-      "value": "RouterOS"
-    },
-    {
       "id": "product:Secure Email Gateway",
       "kind": "product",
       "value": "Secure Email Gateway"
@@ -5592,6 +5587,11 @@
       "id": "product:VeloCloud Orchestrator",
       "kind": "product",
       "value": "VeloCloud Orchestrator"
+    },
+    {
+      "id": "product:Vite",
+      "kind": "product",
+      "value": "Vite"
     },
     {
       "id": "product:Web Experimentation",
@@ -5789,11 +5789,6 @@
       "value": "Microsoft"
     },
     {
-      "id": "vendor:MikroTik",
-      "kind": "vendor",
-      "value": "MikroTik"
-    },
-    {
       "id": "vendor:Mitel",
       "kind": "vendor",
       "value": "Mitel"
@@ -5917,6 +5912,11 @@
       "id": "vendor:Vates",
       "kind": "vendor",
       "value": "Vates"
+    },
+    {
+      "id": "vendor:Vite",
+      "kind": "vendor",
+      "value": "Vite"
     },
     {
       "id": "vendor:WordPress",

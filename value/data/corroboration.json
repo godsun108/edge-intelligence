@@ -2819,6 +2819,23 @@
     },
     {
       "corroborated": false,
+      "identifier": "CVE-2026-140097",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-140097",
+          "title": "CVE-2026-140097 \u2014 Vite Improper Encoding or Escaping of Output Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
       "identifier": "CVE-2026-142748",
       "independent_source_count": 1,
       "record_count": 1,
@@ -3066,23 +3083,6 @@
           "source_id": "CVE-2026-61500",
           "title": "CVE-2026-61500 \u2014 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-67279",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-67279",
-          "title": "CVE-2026-67279 \u2014 Mikrotik RouterOS Improper Enforcement of Behavioral Workflow Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-67279"
         }
       ],
       "sources": [
