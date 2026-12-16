@@ -1382,6 +1382,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-123903",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-123903"
+        }
+      ],
+      "right": "product:VMware vCenter Server",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-123903",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-123903"
+        }
+      ],
+      "right": "vendor:Broadcom",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-124194",
       "observation_count": 1,
       "observations": [
@@ -2006,6 +2036,36 @@
         }
       ],
       "right": "vendor:Vite",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-142119",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-142119"
+        }
+      ],
+      "right": "product:Workspace",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-142119",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-142119"
+        }
+      ],
+      "right": "vendor:ONLYOFFICE",
       "sources": [
         "CISA KEV"
       ]
@@ -2696,66 +2756,6 @@
         }
       ],
       "right": "vendor:Acronis",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-88771",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88771"
-        }
-      ],
-      "right": "product:NetScaler",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-88771",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88771"
-        }
-      ],
-      "right": "vendor:Citrix",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-88772",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88772"
-        }
-      ],
-      "right": "product:NetScaler",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-88772",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88772"
-        }
-      ],
-      "right": "vendor:Citrix",
       "sources": [
         "CISA KEV"
       ]
@@ -3742,19 +3742,11 @@
     {
       "independent_source_count": 1,
       "left": "product:NetScaler",
-      "observation_count": 3,
+      "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
           "source_id": "CVE-2026-88779"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88772"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88771"
         }
       ],
       "right": "vendor:Citrix",
@@ -4125,6 +4117,21 @@
     },
     {
       "independent_source_count": 1,
+      "left": "product:VMware vCenter Server",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-123903"
+        }
+      ],
+      "right": "vendor:Broadcom",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "product:VeloCloud Orchestrator",
       "observation_count": 1,
       "observations": [
@@ -4228,6 +4235,21 @@
         }
       ],
       "right": "vendor:WordPress",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:Workspace",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-142119"
+        }
+      ],
+      "right": "vendor:ONLYOFFICE",
       "sources": [
         "CISA KEV"
       ]
@@ -4994,6 +5016,11 @@
       "value": "CVE-2026-123890"
     },
     {
+      "id": "cve:CVE-2026-123903",
+      "kind": "cve",
+      "value": "CVE-2026-123903"
+    },
+    {
       "id": "cve:CVE-2026-124194",
       "kind": "cve",
       "value": "CVE-2026-124194"
@@ -5097,6 +5124,11 @@
       "id": "cve:CVE-2026-140097",
       "kind": "cve",
       "value": "CVE-2026-140097"
+    },
+    {
+      "id": "cve:CVE-2026-142119",
+      "kind": "cve",
+      "value": "CVE-2026-142119"
     },
     {
       "id": "cve:CVE-2026-142748",
@@ -5212,16 +5244,6 @@
       "id": "cve:CVE-2026-87887",
       "kind": "cve",
       "value": "CVE-2026-87887"
-    },
-    {
-      "id": "cve:CVE-2026-88771",
-      "kind": "cve",
-      "value": "CVE-2026-88771"
-    },
-    {
-      "id": "cve:CVE-2026-88772",
-      "kind": "cve",
-      "value": "CVE-2026-88772"
     },
     {
       "id": "cve:CVE-2026-88779",
@@ -5584,6 +5606,11 @@
       "value": "VMware vCenter"
     },
     {
+      "id": "product:VMware vCenter Server",
+      "kind": "product",
+      "value": "VMware vCenter Server"
+    },
+    {
       "id": "product:VeloCloud Orchestrator",
       "kind": "product",
       "value": "VeloCloud Orchestrator"
@@ -5617,6 +5644,11 @@
       "id": "product:WordPress Core",
       "kind": "product",
       "value": "WordPress Core"
+    },
+    {
+      "id": "product:Workspace",
+      "kind": "product",
+      "value": "Workspace"
     },
     {
       "id": "product:Xen Orchestra",

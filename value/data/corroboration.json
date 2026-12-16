@@ -2479,6 +2479,23 @@
     },
     {
       "corroborated": false,
+      "identifier": "CVE-2026-123903",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-123903",
+          "title": "CVE-2026-123903 \u2014 Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
       "identifier": "CVE-2026-124194",
       "independent_source_count": 1,
       "record_count": 1,
@@ -2828,6 +2845,23 @@
           "source_id": "CVE-2026-140097",
           "title": "CVE-2026-140097 \u2014 Vite Improper Encoding or Escaping of Output Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2026-142119",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-142119",
+          "title": "CVE-2026-142119 \u2014 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142119"
         }
       ],
       "sources": [
@@ -3219,40 +3253,6 @@
           "source_id": "CVE-2026-87887",
           "title": "CVE-2026-87887 \u2014 Acronis Acronis Backup Incorrect Authorization Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-88771",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88771",
-          "title": "CVE-2026-88771 \u2014 Citrix NetScaler Improper Input Validation Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-88771"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-88772",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88772",
-          "title": "CVE-2026-88772 \u2014 Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-88772"
         }
       ],
       "sources": [
