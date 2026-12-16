@@ -1714,15 +1714,15 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2015-3306",
+      "identifier": "CVE-2022-0342",
       "independent_source_count": 1,
       "record_count": 1,
       "records": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2015-3306",
-          "title": "CVE-2015-3306 \u2014 ProFTPD Improper Access Control Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2015-3306"
+          "source_id": "CVE-2022-0342",
+          "title": "CVE-2022-0342 \u2014 Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-0342"
         }
       ],
       "sources": [
@@ -1731,15 +1731,15 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2015-5477",
+      "identifier": "CVE-2022-26771",
       "independent_source_count": 1,
       "record_count": 1,
       "records": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2015-5477",
-          "title": "CVE-2015-5477 \u2014 ISC BIND Data Processing Errors Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2015-5477"
+          "source_id": "CVE-2022-26771",
+          "title": "CVE-2022-26771 \u2014 Apple Multiple Products Out-of-Bounds Write Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-26771"
         }
       ],
       "sources": [
@@ -1748,49 +1748,15 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2016-3081",
+      "identifier": "CVE-2022-32793",
       "independent_source_count": 1,
       "record_count": 1,
       "records": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2016-3081",
-          "title": "CVE-2016-3081 \u2014 Apache Struts Command Injection Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2016-3081"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2021-3199",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2021-3199",
-          "title": "CVE-2021-3199 \u2014 ONLYOFFICE Docs Server Path Traversal Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2021-3199"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2023-22894",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2023-22894",
-          "title": "CVE-2023-22894 \u2014 Strapi Cleartext Storage of Sensitive Information Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-22894"
+          "source_id": "CVE-2022-32793",
+          "title": "CVE-2022-32793 \u2014 Apple Multiple Products Out-of-Bounds Write Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-32793"
         }
       ],
       "sources": [
@@ -1833,6 +1799,23 @@
     },
     {
       "corroborated": false,
+      "identifier": "CVE-2023-45648",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2023-45648",
+          "title": "CVE-2023-45648 \u2014 Apache Tomcat Improper Input Validation Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-45648"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
       "identifier": "CVE-2024-10441",
       "independent_source_count": 1,
       "record_count": 1,
@@ -1850,6 +1833,23 @@
     },
     {
       "corroborated": false,
+      "identifier": "CVE-2024-25608",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-25608",
+          "title": "CVE-2024-25608 \u2014 Liferay Portal and DXP Open Redirect Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-25608"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
       "identifier": "CVE-2024-27834",
       "independent_source_count": 1,
       "record_count": 1,
@@ -1859,6 +1859,91 @@
           "source_id": "CVE-2024-27834",
           "title": "CVE-2024-27834 \u2014 Apple Multiple Products Improper Authentication Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-27834"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2024-3157",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-3157",
+          "title": "CVE-2024-3157 \u2014 Google Chromium Out-of-Bounds Write Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2024-37152",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-37152",
+          "title": "CVE-2024-37152 \u2014 Argo Project Argo CD Improper Authentication Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-37152"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2024-38474",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-38474",
+          "title": "CVE-2024-38474 \u2014 Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-38474"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2025-29927",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-29927",
+          "title": "CVE-2025-29927 \u2014 Vercel Next.js Improper Authorization Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-29927"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2025-4123",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-4123",
+          "title": "CVE-2025-4123 \u2014 Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4123"
         }
       ],
       "sources": [
@@ -1901,15 +1986,15 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2025-61624",
+      "identifier": "CVE-2025-4388",
       "independent_source_count": 1,
       "record_count": 1,
       "records": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2025-61624",
-          "title": "CVE-2025-61624 \u2014 Fortinet Multiple Products Path Traversal Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-61624"
+          "source_id": "CVE-2025-4388",
+          "title": "CVE-2025-4388 \u2014 Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4388"
         }
       ],
       "sources": [
@@ -1918,15 +2003,49 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2026-0322",
+      "identifier": "CVE-2025-4576",
       "independent_source_count": 1,
       "record_count": 1,
       "records": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-0322",
-          "title": "CVE-2026-0322 \u2014 Palo Alto Networks PAN-OS Code Injection Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0322"
+          "source_id": "CVE-2025-4576",
+          "title": "CVE-2025-4576 \u2014 Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4576"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2025-46337",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-46337",
+          "title": "CVE-2025-46337 \u2014 ADOdb SQL Injection Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-46337"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2025-54249",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-54249",
+          "title": "CVE-2025-54249 \u2014 Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-54249"
         }
       ],
       "sources": [
@@ -1944,57 +2063,6 @@
           "source_id": "CVE-2026-0342",
           "title": "CVE-2026-0342 \u2014 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-102489",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102489",
-          "title": "CVE-2026-102489 \u2014 Zammad GmbH Zammad Session Fixation Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-102489"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-102490",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102490",
-          "title": "CVE-2026-102490 \u2014 Zammad GmbH Zammad Improper Privilege Management Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-102490"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-102764",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102764",
-          "title": "CVE-2026-102764 \u2014 BeyondTrust Remote Support Authentication Bypass by Spoofing Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-102764"
         }
       ],
       "sources": [
@@ -2029,74 +2097,6 @@
           "source_id": "CVE-2026-103406",
           "title": "CVE-2026-103406 \u2014 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-103406"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-104286",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-104286",
-          "title": "CVE-2026-104286 \u2014 Fortinet FortiMail Path Traversal Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-104286"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-104935",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-104935",
-          "title": "CVE-2026-104935 \u2014 Ivanti Connect Secure Authentication Bypass by Spoofing Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-104935"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-105133",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-105133",
-          "title": "CVE-2026-105133 \u2014 Ahsay AhsayCBS Improper Authentication Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105133"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-105134",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-105134",
-          "title": "CVE-2026-105134 \u2014 Ahsay AhsayCBS Command Injection Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105134"
         }
       ],
       "sources": [
@@ -2182,23 +2182,6 @@
           "source_id": "CVE-2026-110447",
           "title": "CVE-2026-110447 \u2014 Collabora Online \u2013 Built-in CODE Server OS Command Injection Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-110447"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-110936",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-110936",
-          "title": "CVE-2026-110936 \u2014 Siemens Software Center Uncontrolled Search Path Element Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-110936"
         }
       ],
       "sources": [
@@ -2394,6 +2377,23 @@
     },
     {
       "corroborated": false,
+      "identifier": "CVE-2026-120017",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-120017",
+          "title": "CVE-2026-120017 \u2014 SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
       "identifier": "CVE-2026-120705",
       "independent_source_count": 1,
       "record_count": 1,
@@ -2573,6 +2573,23 @@
           "source_id": "CVE-2026-129448",
           "title": "CVE-2026-129448 \u2014 Apache Roller Deserialization of Untrusted Data Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129448"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2026-131524",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-131524",
+          "title": "CVE-2026-131524 \u2014 Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131524"
         }
       ],
       "sources": [
@@ -2870,6 +2887,23 @@
     },
     {
       "corroborated": false,
+      "identifier": "CVE-2026-142383",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-142383",
+          "title": "CVE-2026-142383 \u2014 Fortinet FortiWeb Path Traversal Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142383"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
       "identifier": "CVE-2026-142748",
       "independent_source_count": 1,
       "record_count": 1,
@@ -2913,6 +2947,23 @@
           "source_id": "CVE-2026-145693",
           "title": "CVE-2026-145693 \u2014 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2026-145705",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-145705",
+          "title": "CVE-2026-145705 \u2014 Microsoft Windows Out-of-bounds Read Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145705"
         }
       ],
       "sources": [
@@ -2989,23 +3040,6 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2026-21589",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-21589",
-          "title": "CVE-2026-21589 \u2014 Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-21589"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
       "identifier": "CVE-2026-23871",
       "independent_source_count": 1,
       "record_count": 1,
@@ -3032,6 +3066,23 @@
           "source_id": "CVE-2026-40217",
           "title": "CVE-2026-40217 \u2014 BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-40217"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2026-41225",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-41225",
+          "title": "CVE-2026-41225 \u2014 F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-41225"
         }
       ],
       "sources": [
@@ -3108,6 +3159,40 @@
     },
     {
       "corroborated": false,
+      "identifier": "CVE-2026-58072",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-58072",
+          "title": "CVE-2026-58072 \u2014 Veeam Service Provider Console Path Traversal Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58072"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2026-58073",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-58073",
+          "title": "CVE-2026-58073 \u2014 Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58073"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
       "identifier": "CVE-2026-61500",
       "independent_source_count": 1,
       "record_count": 1,
@@ -3159,40 +3244,6 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2026-76504",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76504",
-          "title": "CVE-2026-76504 \u2014 Cisco Catalyst SD-WAN Manager Hex Encoding Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-76504"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-76519",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76519",
-          "title": "CVE-2026-76519 \u2014 Cisco Secure Email Gateway Relative Path Traversal Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-76519"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
       "identifier": "CVE-2026-80325",
       "independent_source_count": 1,
       "record_count": 1,
@@ -3227,15 +3278,15 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2026-86950",
+      "identifier": "CVE-2026-86934",
       "independent_source_count": 1,
       "record_count": 1,
       "records": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-86950",
-          "title": "CVE-2026-86950 \u2014 Apple Multiple Products Out-of-Bounds Write Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-86950"
+          "source_id": "CVE-2026-86934",
+          "title": "CVE-2026-86934 \u2014 Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-86934"
         }
       ],
       "sources": [
@@ -3253,23 +3304,6 @@
           "source_id": "CVE-2026-87887",
           "title": "CVE-2026-87887 \u2014 Acronis Acronis Backup Incorrect Authorization Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-88779",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88779",
-          "title": "CVE-2026-88779 \u2014 Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-88779"
         }
       ],
       "sources": [
@@ -3304,23 +3338,6 @@
           "source_id": "CVE-2026-90817",
           "title": "CVE-2026-90817 \u2014 Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-90817"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-96652",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96652",
-          "title": "CVE-2026-96652 \u2014 Plex Media Server Server-Side Request Forgery (SSRF) Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-96652"
         }
       ],
       "sources": [
@@ -3372,23 +3389,6 @@
           "source_id": "CVE-2026-96656",
           "title": "CVE-2026-96656 \u2014 Plex Media Server External Control of File Name or Path Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-96656"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-96951",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96951",
-          "title": "CVE-2026-96951 \u2014 Microsoft Windows Command Injection Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-96951"
         }
       ],
       "sources": [

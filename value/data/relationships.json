@@ -32,210 +32,180 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2015-3306",
+      "left": "cve:CVE-2022-0342",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2015-3306"
+          "source_id": "CVE-2022-0342"
         }
       ],
-      "right": "product:ProFTPD",
+      "right": "product:Multiple Firewalls",
       "sources": [
         "CISA KEV"
       ]
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2015-3306",
+      "left": "cve:CVE-2022-0342",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2015-3306"
+          "source_id": "CVE-2022-0342"
         }
       ],
-      "right": "vendor:ProFTPD",
+      "right": "vendor:Zyxel",
       "sources": [
         "CISA KEV"
       ]
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2015-5477",
+      "left": "cve:CVE-2022-26771",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2015-5477"
+          "source_id": "CVE-2022-26771"
         }
       ],
-      "right": "product:BIND",
+      "right": "product:Multiple Products",
       "sources": [
         "CISA KEV"
       ]
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2015-5477",
+      "left": "cve:CVE-2022-26771",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2015-5477"
+          "source_id": "CVE-2022-26771"
         }
       ],
-      "right": "vendor:ISC",
+      "right": "vendor:Apple",
       "sources": [
         "CISA KEV"
       ]
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2016-3081",
+      "left": "cve:CVE-2022-32793",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2016-3081"
+          "source_id": "CVE-2022-32793"
         }
       ],
-      "right": "product:Struts",
+      "right": "product:Multiple Products",
       "sources": [
         "CISA KEV"
       ]
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2016-3081",
+      "left": "cve:CVE-2022-32793",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2016-3081"
+          "source_id": "CVE-2022-32793"
+        }
+      ],
+      "right": "vendor:Apple",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2023-25914",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2023-25914"
+        }
+      ],
+      "right": "product:AK-SM 800A Series",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2023-25914",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2023-25914"
+        }
+      ],
+      "right": "vendor:Danfoss",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2023-25915",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2023-25915"
+        }
+      ],
+      "right": "product:AK-SM 800A Series",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2023-25915",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2023-25915"
+        }
+      ],
+      "right": "vendor:Danfoss",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2023-45648",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2023-45648"
+        }
+      ],
+      "right": "product:Tomcat",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2023-45648",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2023-45648"
         }
       ],
       "right": "vendor:Apache",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2021-3199",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2021-3199"
-        }
-      ],
-      "right": "product:Docs",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2021-3199",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2021-3199"
-        }
-      ],
-      "right": "vendor:ONLYOFFICE",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2023-22894",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2023-22894"
-        }
-      ],
-      "right": "product:Strapi",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2023-22894",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2023-22894"
-        }
-      ],
-      "right": "vendor:Strapi",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2023-25914",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2023-25914"
-        }
-      ],
-      "right": "product:AK-SM 800A Series",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2023-25914",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2023-25914"
-        }
-      ],
-      "right": "vendor:Danfoss",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2023-25915",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2023-25915"
-        }
-      ],
-      "right": "product:AK-SM 800A Series",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2023-25915",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2023-25915"
-        }
-      ],
-      "right": "vendor:Danfoss",
       "sources": [
         "CISA KEV"
       ]
@@ -272,6 +242,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2024-25608",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-25608"
+        }
+      ],
+      "right": "product:Portal and DXP",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2024-25608",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-25608"
+        }
+      ],
+      "right": "vendor:Liferay",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2024-27834",
       "observation_count": 1,
       "observations": [
@@ -296,6 +296,156 @@
         }
       ],
       "right": "vendor:Apple",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2024-3157",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-3157"
+        }
+      ],
+      "right": "product:Chromium",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2024-3157",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-3157"
+        }
+      ],
+      "right": "vendor:Google",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2024-37152",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-37152"
+        }
+      ],
+      "right": "product:Argo CD",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2024-37152",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-37152"
+        }
+      ],
+      "right": "vendor:Argo Project",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2024-38474",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-38474"
+        }
+      ],
+      "right": "product:HTTP Server",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2024-38474",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-38474"
+        }
+      ],
+      "right": "vendor:Apache",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2025-29927",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-29927"
+        }
+      ],
+      "right": "product:Next.js",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2025-29927",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-29927"
+        }
+      ],
+      "right": "vendor:Vercel",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2025-4123",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-4123"
+        }
+      ],
+      "right": "product:Grafana",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2025-4123",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-4123"
+        }
+      ],
+      "right": "vendor:Grafana",
       "sources": [
         "CISA KEV"
       ]
@@ -362,60 +512,120 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2025-61624",
+      "left": "cve:CVE-2025-4388",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2025-61624"
+          "source_id": "CVE-2025-4388"
         }
       ],
-      "right": "product:Multiple Products",
+      "right": "product:Portal and DXP",
       "sources": [
         "CISA KEV"
       ]
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2025-61624",
+      "left": "cve:CVE-2025-4388",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2025-61624"
+          "source_id": "CVE-2025-4388"
         }
       ],
-      "right": "vendor:Fortinet",
+      "right": "vendor:Liferay",
       "sources": [
         "CISA KEV"
       ]
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-0322",
+      "left": "cve:CVE-2025-4576",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-0322"
+          "source_id": "CVE-2025-4576"
         }
       ],
-      "right": "product:PAN-OS",
+      "right": "product:Portal and DXP",
       "sources": [
         "CISA KEV"
       ]
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-0322",
+      "left": "cve:CVE-2025-4576",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-0322"
+          "source_id": "CVE-2025-4576"
         }
       ],
-      "right": "vendor:Palo Alto Networks",
+      "right": "vendor:Liferay",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2025-46337",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-46337"
+        }
+      ],
+      "right": "product:ADOdb",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2025-46337",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-46337"
+        }
+      ],
+      "right": "vendor:ADOdb",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2025-54249",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-54249"
+        }
+      ],
+      "right": "product:Experience Manager",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2025-54249",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-54249"
+        }
+      ],
+      "right": "vendor:Adobe",
       "sources": [
         "CISA KEV"
       ]
@@ -446,96 +656,6 @@
         }
       ],
       "right": "vendor:Palo Alto Networks",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-102489",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102489"
-        }
-      ],
-      "right": "product:Zammad",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-102489",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102489"
-        }
-      ],
-      "right": "vendor:Zammad GmbH",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-102490",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102490"
-        }
-      ],
-      "right": "product:Zammad",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-102490",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102490"
-        }
-      ],
-      "right": "vendor:Zammad GmbH",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-102764",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102764"
-        }
-      ],
-      "right": "product:Remote Support",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-102764",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102764"
-        }
-      ],
-      "right": "vendor:BeyondTrust",
       "sources": [
         "CISA KEV"
       ]
@@ -596,126 +716,6 @@
         }
       ],
       "right": "vendor:Hewlett Packard Enterprise (HPE)",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-104286",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-104286"
-        }
-      ],
-      "right": "product:FortiMail",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-104286",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-104286"
-        }
-      ],
-      "right": "vendor:Fortinet",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-104935",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-104935"
-        }
-      ],
-      "right": "product:Connect Secure",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-104935",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-104935"
-        }
-      ],
-      "right": "vendor:Ivanti",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-105133",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-105133"
-        }
-      ],
-      "right": "product:AhsayCBS",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-105133",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-105133"
-        }
-      ],
-      "right": "vendor:Ahsay",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-105134",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-105134"
-        }
-      ],
-      "right": "product:AhsayCBS",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-105134",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-105134"
-        }
-      ],
-      "right": "vendor:Ahsay",
       "sources": [
         "CISA KEV"
       ]
@@ -866,36 +866,6 @@
         }
       ],
       "right": "vendor:Collabora",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-110936",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-110936"
-        }
-      ],
-      "right": "product:Software Center",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-110936",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-110936"
-        }
-      ],
-      "right": "vendor:Siemens",
       "sources": [
         "CISA KEV"
       ]
@@ -1232,6 +1202,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-120017",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-120017"
+        }
+      ],
+      "right": "product:NetWeaver AS ABAP and ABAP Platform",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-120017",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-120017"
+        }
+      ],
+      "right": "vendor:SAP",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-120705",
       "observation_count": 1,
       "observations": [
@@ -1556,6 +1556,36 @@
         }
       ],
       "right": "vendor:Apache",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-131524",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-131524"
+        }
+      ],
+      "right": "product:Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-131524",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-131524"
+        }
+      ],
+      "right": "vendor:Cisco",
       "sources": [
         "CISA KEV"
       ]
@@ -2072,6 +2102,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-142383",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-142383"
+        }
+      ],
+      "right": "product:FortiWeb",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-142383",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-142383"
+        }
+      ],
+      "right": "vendor:Fortinet",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-142748",
       "observation_count": 1,
       "observations": [
@@ -2153,6 +2213,36 @@
         {
           "source": "CISA KEV",
           "source_id": "CVE-2026-145693"
+        }
+      ],
+      "right": "vendor:Microsoft",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-145705",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-145705"
+        }
+      ],
+      "right": "product:Windows",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-145705",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-145705"
         }
       ],
       "right": "vendor:Microsoft",
@@ -2282,36 +2372,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-21589",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-21589"
-        }
-      ],
-      "right": "product:Multiple Products",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-21589",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-21589"
-        }
-      ],
-      "right": "vendor:Atlassian",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2026-23871",
       "observation_count": 1,
       "observations": [
@@ -2366,6 +2426,36 @@
         }
       ],
       "right": "vendor:BerriAI",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-41225",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-41225"
+        }
+      ],
+      "right": "product:BIG-IP",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-41225",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-41225"
+        }
+      ],
+      "right": "vendor:F5",
       "sources": [
         "CISA KEV"
       ]
@@ -2492,6 +2582,66 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-58072",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-58072"
+        }
+      ],
+      "right": "product:Service Provider Console",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-58072",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-58072"
+        }
+      ],
+      "right": "vendor:Veeam",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-58073",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-58073"
+        }
+      ],
+      "right": "product:Service Provider Console",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-58073",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-58073"
+        }
+      ],
+      "right": "vendor:Veeam",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-61500",
       "observation_count": 1,
       "observations": [
@@ -2582,66 +2732,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-76504",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76504"
-        }
-      ],
-      "right": "product:Catalyst SD-WAN Manager",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-76504",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76504"
-        }
-      ],
-      "right": "vendor:Cisco",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-76519",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76519"
-        }
-      ],
-      "right": "product:Secure Email Gateway",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-76519",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76519"
-        }
-      ],
-      "right": "vendor:Cisco",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2026-80325",
       "observation_count": 1,
       "observations": [
@@ -2702,30 +2792,30 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-86950",
+      "left": "cve:CVE-2026-86934",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-86950"
+          "source_id": "CVE-2026-86934"
         }
       ],
-      "right": "product:Multiple Products",
+      "right": "product:FileMaker Server",
       "sources": [
         "CISA KEV"
       ]
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-86950",
+      "left": "cve:CVE-2026-86934",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-86950"
+          "source_id": "CVE-2026-86934"
         }
       ],
-      "right": "vendor:Apple",
+      "right": "vendor:Claris",
       "sources": [
         "CISA KEV"
       ]
@@ -2756,36 +2846,6 @@
         }
       ],
       "right": "vendor:Acronis",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-88779",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88779"
-        }
-      ],
-      "right": "product:NetScaler",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-88779",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88779"
-        }
-      ],
-      "right": "vendor:Citrix",
       "sources": [
         "CISA KEV"
       ]
@@ -2852,36 +2912,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-96652",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96652"
-        }
-      ],
-      "right": "product:Media Server",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-96652",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96652"
-        }
-      ],
-      "right": "vendor:Plex",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2026-96654",
       "observation_count": 1,
       "observations": [
@@ -2966,36 +2996,6 @@
         }
       ],
       "right": "vendor:Plex",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-96951",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96951"
-        }
-      ],
-      "right": "product:Windows",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-96951",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96951"
-        }
-      ],
-      "right": "vendor:Microsoft",
       "sources": [
         "CISA KEV"
       ]
@@ -3041,6 +3041,21 @@
         }
       ],
       "right": "vendor:Microsoft",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:ADOdb",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-46337"
+        }
+      ],
+      "right": "vendor:ADOdb",
       "sources": [
         "CISA KEV"
       ]
@@ -3100,25 +3115,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:AhsayCBS",
-      "observation_count": 2,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-105134"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-105133"
-        }
-      ],
-      "right": "vendor:Ahsay",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "product:AntiCsrf",
       "observation_count": 1,
       "observations": [
@@ -3128,6 +3124,21 @@
         }
       ],
       "right": "vendor:Idunno",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:Argo CD",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-37152"
+        }
+      ],
+      "right": "vendor:Argo Project",
       "sources": [
         "CISA KEV"
       ]
@@ -3179,12 +3190,12 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:BIG-IP APM",
+      "left": "product:BIG-IP",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-145717"
+          "source_id": "CVE-2026-41225"
         }
       ],
       "right": "vendor:F5",
@@ -3194,15 +3205,15 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:BIND",
+      "left": "product:BIG-IP APM",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2015-5477"
+          "source_id": "CVE-2026-145717"
         }
       ],
-      "right": "vendor:ISC",
+      "right": "vendor:F5",
       "sources": [
         "CISA KEV"
       ]
@@ -3254,24 +3265,13 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:Catalyst SD-WAN Manager",
-      "observation_count": 1,
+      "left": "product:Chromium",
+      "observation_count": 2,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-76504"
-        }
-      ],
-      "right": "vendor:Cisco",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:Chromium",
-      "observation_count": 1,
-      "observations": [
+          "source_id": "CVE-2024-3157"
+        },
         {
           "source": "CISA KEV",
           "source_id": "CVE-2026-125350"
@@ -3330,7 +3330,7 @@
     {
       "independent_source_count": 1,
       "left": "product:Connect Secure",
-      "observation_count": 3,
+      "observation_count": 2,
       "observations": [
         {
           "source": "CISA KEV",
@@ -3339,10 +3339,6 @@
         {
           "source": "CISA KEV",
           "source_id": "CVE-2026-111357"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-104935"
         }
       ],
       "right": "vendor:Ivanti",
@@ -3386,21 +3382,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:Docs",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2021-3199"
-        }
-      ],
-      "right": "vendor:ONLYOFFICE",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "product:Exchange Server",
       "observation_count": 1,
       "observations": [
@@ -3410,6 +3391,21 @@
         }
       ],
       "right": "vendor:Microsoft",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:Experience Manager",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-54249"
+        }
+      ],
+      "right": "vendor:Adobe",
       "sources": [
         "CISA KEV"
       ]
@@ -3431,6 +3427,21 @@
     },
     {
       "independent_source_count": 1,
+      "left": "product:FileMaker Server",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-86934"
+        }
+      ],
+      "right": "vendor:Claris",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "product:FortiAnalyzer and FortiManager",
       "observation_count": 1,
       "observations": [
@@ -3446,12 +3457,12 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:FortiMail",
+      "left": "product:FortiWeb",
       "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-104286"
+          "source_id": "CVE-2026-142383"
         }
       ],
       "right": "vendor:Fortinet",
@@ -3510,6 +3521,21 @@
     },
     {
       "independent_source_count": 1,
+      "left": "product:Grafana",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-4123"
+        }
+      ],
+      "right": "vendor:Grafana",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "product:HTTP File Server (HFS)",
       "observation_count": 1,
       "observations": [
@@ -3519,6 +3545,21 @@
         }
       ],
       "right": "vendor:Rejetto",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:HTTP Server",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-38474"
+        }
+      ],
+      "right": "vendor:Apache",
       "sources": [
         "CISA KEV"
       ]
@@ -3605,7 +3646,7 @@
     {
       "independent_source_count": 1,
       "left": "product:Media Server",
-      "observation_count": 4,
+      "observation_count": 3,
       "observations": [
         {
           "source": "CISA KEV",
@@ -3618,10 +3659,6 @@
         {
           "source": "CISA KEV",
           "source_id": "CVE-2026-96654"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96652"
         }
       ],
       "right": "vendor:Plex",
@@ -3662,19 +3699,15 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:Multiple Products",
-      "observation_count": 2,
+      "left": "product:Multiple Firewalls",
+      "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2024-27834"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-86950"
+          "source_id": "CVE-2022-0342"
         }
       ],
-      "right": "vendor:Apple",
+      "right": "vendor:Zyxel",
       "sources": [
         "CISA KEV"
       ]
@@ -3682,14 +3715,22 @@
     {
       "independent_source_count": 1,
       "left": "product:Multiple Products",
-      "observation_count": 1,
+      "observation_count": 3,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-21589"
+          "source_id": "CVE-2022-32793"
+        },
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2022-26771"
+        },
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-27834"
         }
       ],
-      "right": "vendor:Atlassian",
+      "right": "vendor:Apple",
       "sources": [
         "CISA KEV"
       ]
@@ -3726,36 +3767,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:Multiple Products",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2025-61624"
-        }
-      ],
-      "right": "vendor:Fortinet",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:NetScaler",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-88779"
-        }
-      ],
-      "right": "vendor:Citrix",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "product:NetWeaver",
       "observation_count": 1,
       "observations": [
@@ -3765,6 +3776,36 @@
         }
       ],
       "right": "vendor:SAP",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:NetWeaver AS ABAP and ABAP Platform",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-120017"
+        }
+      ],
+      "right": "vendor:SAP",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:Next.js",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-29927"
+        }
+      ],
+      "right": "vendor:Vercel",
       "sources": [
         "CISA KEV"
       ]
@@ -3802,15 +3843,11 @@
     {
       "independent_source_count": 1,
       "left": "product:PAN-OS",
-      "observation_count": 2,
+      "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
           "source_id": "CVE-2026-0342"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-0322"
         }
       ],
       "right": "vendor:Palo Alto Networks",
@@ -3858,15 +3895,23 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:ProFTPD",
-      "observation_count": 1,
+      "left": "product:Portal and DXP",
+      "observation_count": 3,
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2015-3306"
+          "source_id": "CVE-2025-4576"
+        },
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2025-4388"
+        },
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2024-25608"
         }
       ],
-      "right": "vendor:ProFTPD",
+      "right": "vendor:Liferay",
       "sources": [
         "CISA KEV"
       ]
@@ -3882,21 +3927,6 @@
         }
       ],
       "right": "vendor:Perforce",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:Remote Support",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102764"
-        }
-      ],
-      "right": "vendor:BeyondTrust",
       "sources": [
         "CISA KEV"
       ]
@@ -3934,15 +3964,11 @@
     {
       "independent_source_count": 1,
       "left": "product:Secure Email Gateway",
-      "observation_count": 2,
+      "observation_count": 1,
       "observations": [
         {
           "source": "CISA KEV",
           "source_id": "CVE-2026-131530"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76519"
         }
       ],
       "right": "vendor:Cisco",
@@ -3967,6 +3993,40 @@
     },
     {
       "independent_source_count": 1,
+      "left": "product:Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-131524"
+        }
+      ],
+      "right": "vendor:Cisco",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:Service Provider Console",
+      "observation_count": 2,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-58072"
+        },
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-58073"
+        }
+      ],
+      "right": "vendor:Veeam",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "product:SiteGuard Server Edition",
       "observation_count": 1,
       "observations": [
@@ -3982,21 +4042,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:Software Center",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-110936"
-        }
-      ],
-      "right": "vendor:Siemens",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "product:SonicOS SSLVPN",
       "observation_count": 1,
       "observations": [
@@ -4006,36 +4051,6 @@
         }
       ],
       "right": "vendor:SonicWall",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:Strapi",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2023-22894"
-        }
-      ],
-      "right": "vendor:Strapi",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:Struts",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2016-3081"
-        }
-      ],
-      "right": "vendor:Apache",
       "sources": [
         "CISA KEV"
       ]
@@ -4066,6 +4081,21 @@
         }
       ],
       "right": "vendor:JetBrains",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:Tomcat",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2023-45648"
+        }
+      ],
+      "right": "vendor:Apache",
       "sources": [
         "CISA KEV"
       ]
@@ -4212,11 +4242,11 @@
       "observations": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-105519"
+          "source_id": "CVE-2026-145705"
         },
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-96951"
+          "source_id": "CVE-2026-105519"
         }
       ],
       "right": "vendor:Microsoft",
@@ -4265,25 +4295,6 @@
         }
       ],
       "right": "vendor:Vates",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:Zammad",
-      "observation_count": 2,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102490"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-102489"
-        }
-      ],
-      "right": "vendor:Zammad GmbH",
       "sources": [
         "CISA KEV"
       ]
@@ -4791,29 +4802,19 @@
       "value": "CVE-2000-0508"
     },
     {
-      "id": "cve:CVE-2015-3306",
+      "id": "cve:CVE-2022-0342",
       "kind": "cve",
-      "value": "CVE-2015-3306"
+      "value": "CVE-2022-0342"
     },
     {
-      "id": "cve:CVE-2015-5477",
+      "id": "cve:CVE-2022-26771",
       "kind": "cve",
-      "value": "CVE-2015-5477"
+      "value": "CVE-2022-26771"
     },
     {
-      "id": "cve:CVE-2016-3081",
+      "id": "cve:CVE-2022-32793",
       "kind": "cve",
-      "value": "CVE-2016-3081"
-    },
-    {
-      "id": "cve:CVE-2021-3199",
-      "kind": "cve",
-      "value": "CVE-2021-3199"
-    },
-    {
-      "id": "cve:CVE-2023-22894",
-      "kind": "cve",
-      "value": "CVE-2023-22894"
+      "value": "CVE-2022-32793"
     },
     {
       "id": "cve:CVE-2023-25914",
@@ -4826,14 +4827,49 @@
       "value": "CVE-2023-25915"
     },
     {
+      "id": "cve:CVE-2023-45648",
+      "kind": "cve",
+      "value": "CVE-2023-45648"
+    },
+    {
       "id": "cve:CVE-2024-10441",
       "kind": "cve",
       "value": "CVE-2024-10441"
     },
     {
+      "id": "cve:CVE-2024-25608",
+      "kind": "cve",
+      "value": "CVE-2024-25608"
+    },
+    {
       "id": "cve:CVE-2024-27834",
       "kind": "cve",
       "value": "CVE-2024-27834"
+    },
+    {
+      "id": "cve:CVE-2024-3157",
+      "kind": "cve",
+      "value": "CVE-2024-3157"
+    },
+    {
+      "id": "cve:CVE-2024-37152",
+      "kind": "cve",
+      "value": "CVE-2024-37152"
+    },
+    {
+      "id": "cve:CVE-2024-38474",
+      "kind": "cve",
+      "value": "CVE-2024-38474"
+    },
+    {
+      "id": "cve:CVE-2025-29927",
+      "kind": "cve",
+      "value": "CVE-2025-29927"
+    },
+    {
+      "id": "cve:CVE-2025-4123",
+      "kind": "cve",
+      "value": "CVE-2025-4123"
     },
     {
       "id": "cve:CVE-2025-41450",
@@ -4846,34 +4882,29 @@
       "value": "CVE-2025-42884"
     },
     {
-      "id": "cve:CVE-2025-61624",
+      "id": "cve:CVE-2025-4388",
       "kind": "cve",
-      "value": "CVE-2025-61624"
+      "value": "CVE-2025-4388"
     },
     {
-      "id": "cve:CVE-2026-0322",
+      "id": "cve:CVE-2025-4576",
       "kind": "cve",
-      "value": "CVE-2026-0322"
+      "value": "CVE-2025-4576"
+    },
+    {
+      "id": "cve:CVE-2025-46337",
+      "kind": "cve",
+      "value": "CVE-2025-46337"
+    },
+    {
+      "id": "cve:CVE-2025-54249",
+      "kind": "cve",
+      "value": "CVE-2025-54249"
     },
     {
       "id": "cve:CVE-2026-0342",
       "kind": "cve",
       "value": "CVE-2026-0342"
-    },
-    {
-      "id": "cve:CVE-2026-102489",
-      "kind": "cve",
-      "value": "CVE-2026-102489"
-    },
-    {
-      "id": "cve:CVE-2026-102490",
-      "kind": "cve",
-      "value": "CVE-2026-102490"
-    },
-    {
-      "id": "cve:CVE-2026-102764",
-      "kind": "cve",
-      "value": "CVE-2026-102764"
     },
     {
       "id": "cve:CVE-2026-102895",
@@ -4884,26 +4915,6 @@
       "id": "cve:CVE-2026-103406",
       "kind": "cve",
       "value": "CVE-2026-103406"
-    },
-    {
-      "id": "cve:CVE-2026-104286",
-      "kind": "cve",
-      "value": "CVE-2026-104286"
-    },
-    {
-      "id": "cve:CVE-2026-104935",
-      "kind": "cve",
-      "value": "CVE-2026-104935"
-    },
-    {
-      "id": "cve:CVE-2026-105133",
-      "kind": "cve",
-      "value": "CVE-2026-105133"
-    },
-    {
-      "id": "cve:CVE-2026-105134",
-      "kind": "cve",
-      "value": "CVE-2026-105134"
     },
     {
       "id": "cve:CVE-2026-105519",
@@ -4929,11 +4940,6 @@
       "id": "cve:CVE-2026-110447",
       "kind": "cve",
       "value": "CVE-2026-110447"
-    },
-    {
-      "id": "cve:CVE-2026-110936",
-      "kind": "cve",
-      "value": "CVE-2026-110936"
     },
     {
       "id": "cve:CVE-2026-111357",
@@ -4991,6 +4997,11 @@
       "value": "CVE-2026-119977"
     },
     {
+      "id": "cve:CVE-2026-120017",
+      "kind": "cve",
+      "value": "CVE-2026-120017"
+    },
+    {
       "id": "cve:CVE-2026-120705",
       "kind": "cve",
       "value": "CVE-2026-120705"
@@ -5044,6 +5055,11 @@
       "id": "cve:CVE-2026-129448",
       "kind": "cve",
       "value": "CVE-2026-129448"
+    },
+    {
+      "id": "cve:CVE-2026-131524",
+      "kind": "cve",
+      "value": "CVE-2026-131524"
     },
     {
       "id": "cve:CVE-2026-131530",
@@ -5131,6 +5147,11 @@
       "value": "CVE-2026-142119"
     },
     {
+      "id": "cve:CVE-2026-142383",
+      "kind": "cve",
+      "value": "CVE-2026-142383"
+    },
+    {
       "id": "cve:CVE-2026-142748",
       "kind": "cve",
       "value": "CVE-2026-142748"
@@ -5144,6 +5165,11 @@
       "id": "cve:CVE-2026-145693",
       "kind": "cve",
       "value": "CVE-2026-145693"
+    },
+    {
+      "id": "cve:CVE-2026-145705",
+      "kind": "cve",
+      "value": "CVE-2026-145705"
     },
     {
       "id": "cve:CVE-2026-145717",
@@ -5166,11 +5192,6 @@
       "value": "CVE-2026-20320"
     },
     {
-      "id": "cve:CVE-2026-21589",
-      "kind": "cve",
-      "value": "CVE-2026-21589"
-    },
-    {
       "id": "cve:CVE-2026-23871",
       "kind": "cve",
       "value": "CVE-2026-23871"
@@ -5179,6 +5200,11 @@
       "id": "cve:CVE-2026-40217",
       "kind": "cve",
       "value": "CVE-2026-40217"
+    },
+    {
+      "id": "cve:CVE-2026-41225",
+      "kind": "cve",
+      "value": "CVE-2026-41225"
     },
     {
       "id": "cve:CVE-2026-41709",
@@ -5201,6 +5227,16 @@
       "value": "CVE-2026-52910"
     },
     {
+      "id": "cve:CVE-2026-58072",
+      "kind": "cve",
+      "value": "CVE-2026-58072"
+    },
+    {
+      "id": "cve:CVE-2026-58073",
+      "kind": "cve",
+      "value": "CVE-2026-58073"
+    },
+    {
       "id": "cve:CVE-2026-61500",
       "kind": "cve",
       "value": "CVE-2026-61500"
@@ -5216,16 +5252,6 @@
       "value": "CVE-2026-76466"
     },
     {
-      "id": "cve:CVE-2026-76504",
-      "kind": "cve",
-      "value": "CVE-2026-76504"
-    },
-    {
-      "id": "cve:CVE-2026-76519",
-      "kind": "cve",
-      "value": "CVE-2026-76519"
-    },
-    {
       "id": "cve:CVE-2026-80325",
       "kind": "cve",
       "value": "CVE-2026-80325"
@@ -5236,19 +5262,14 @@
       "value": "CVE-2026-80326"
     },
     {
-      "id": "cve:CVE-2026-86950",
+      "id": "cve:CVE-2026-86934",
       "kind": "cve",
-      "value": "CVE-2026-86950"
+      "value": "CVE-2026-86934"
     },
     {
       "id": "cve:CVE-2026-87887",
       "kind": "cve",
       "value": "CVE-2026-87887"
-    },
-    {
-      "id": "cve:CVE-2026-88779",
-      "kind": "cve",
-      "value": "CVE-2026-88779"
     },
     {
       "id": "cve:CVE-2026-90436",
@@ -5259,11 +5280,6 @@
       "id": "cve:CVE-2026-90817",
       "kind": "cve",
       "value": "CVE-2026-90817"
-    },
-    {
-      "id": "cve:CVE-2026-96652",
-      "kind": "cve",
-      "value": "CVE-2026-96652"
     },
     {
       "id": "cve:CVE-2026-96654",
@@ -5281,11 +5297,6 @@
       "value": "CVE-2026-96656"
     },
     {
-      "id": "cve:CVE-2026-96951",
-      "kind": "cve",
-      "value": "CVE-2026-96951"
-    },
-    {
       "id": "cve:CVE-2026-97229",
       "kind": "cve",
       "value": "CVE-2026-97229"
@@ -5294,6 +5305,11 @@
       "id": "product:.NET Framework",
       "kind": "product",
       "value": ".NET Framework"
+    },
+    {
+      "id": "product:ADOdb",
+      "kind": "product",
+      "value": "ADOdb"
     },
     {
       "id": "product:AI Guardrails and Red Team",
@@ -5311,14 +5327,14 @@
       "value": "Acronis Backup"
     },
     {
-      "id": "product:AhsayCBS",
-      "kind": "product",
-      "value": "AhsayCBS"
-    },
-    {
       "id": "product:AntiCsrf",
       "kind": "product",
       "value": "AntiCsrf"
+    },
+    {
+      "id": "product:Argo CD",
+      "kind": "product",
+      "value": "Argo CD"
     },
     {
       "id": "product:Aspera Faspex",
@@ -5336,14 +5352,14 @@
       "value": "Azure API Management (APIM)"
     },
     {
+      "id": "product:BIG-IP",
+      "kind": "product",
+      "value": "BIG-IP"
+    },
+    {
       "id": "product:BIG-IP APM",
       "kind": "product",
       "value": "BIG-IP APM"
-    },
-    {
-      "id": "product:BIND",
-      "kind": "product",
-      "value": "BIND"
     },
     {
       "id": "product:Barracuda Email Security Gateway (ESG)",
@@ -5359,11 +5375,6 @@
       "id": "product:Brotli",
       "kind": "product",
       "value": "Brotli"
-    },
-    {
-      "id": "product:Catalyst SD-WAN Manager",
-      "kind": "product",
-      "value": "Catalyst SD-WAN Manager"
     },
     {
       "id": "product:Chromium",
@@ -5401,14 +5412,14 @@
       "value": "DiskStation Manager (DSM)"
     },
     {
-      "id": "product:Docs",
-      "kind": "product",
-      "value": "Docs"
-    },
-    {
       "id": "product:Exchange Server",
       "kind": "product",
       "value": "Exchange Server"
+    },
+    {
+      "id": "product:Experience Manager",
+      "kind": "product",
+      "value": "Experience Manager"
     },
     {
       "id": "product:Expressway Series",
@@ -5416,14 +5427,19 @@
       "value": "Expressway Series"
     },
     {
+      "id": "product:FileMaker Server",
+      "kind": "product",
+      "value": "FileMaker Server"
+    },
+    {
       "id": "product:FortiAnalyzer and FortiManager",
       "kind": "product",
       "value": "FortiAnalyzer and FortiManager"
     },
     {
-      "id": "product:FortiMail",
+      "id": "product:FortiWeb",
       "kind": "product",
-      "value": "FortiMail"
+      "value": "FortiWeb"
     },
     {
       "id": "product:FreeSwitch",
@@ -5441,9 +5457,19 @@
       "value": "GeoServer"
     },
     {
+      "id": "product:Grafana",
+      "kind": "product",
+      "value": "Grafana"
+    },
+    {
       "id": "product:HTTP File Server (HFS)",
       "kind": "product",
       "value": "HTTP File Server (HFS)"
+    },
+    {
+      "id": "product:HTTP Server",
+      "kind": "product",
+      "value": "HTTP Server"
     },
     {
       "id": "product:Juniper Session Smart Conductor and Session Smart Router",
@@ -5481,19 +5507,29 @@
       "value": "MiCollab"
     },
     {
+      "id": "product:Multiple Firewalls",
+      "kind": "product",
+      "value": "Multiple Firewalls"
+    },
+    {
       "id": "product:Multiple Products",
       "kind": "product",
       "value": "Multiple Products"
     },
     {
-      "id": "product:NetScaler",
-      "kind": "product",
-      "value": "NetScaler"
-    },
-    {
       "id": "product:NetWeaver",
       "kind": "product",
       "value": "NetWeaver"
+    },
+    {
+      "id": "product:NetWeaver AS ABAP and ABAP Platform",
+      "kind": "product",
+      "value": "NetWeaver AS ABAP and ABAP Platform"
+    },
+    {
+      "id": "product:Next.js",
+      "kind": "product",
+      "value": "Next.js"
     },
     {
       "id": "product:Office",
@@ -5521,19 +5557,14 @@
       "value": "PingIDM"
     },
     {
-      "id": "product:ProFTPD",
+      "id": "product:Portal and DXP",
       "kind": "product",
-      "value": "ProFTPD"
+      "value": "Portal and DXP"
     },
     {
       "id": "product:Puppet Enterprise",
       "kind": "product",
       "value": "Puppet Enterprise"
-    },
-    {
-      "id": "product:Remote Support",
-      "kind": "product",
-      "value": "Remote Support"
     },
     {
       "id": "product:Research Electronic Data Capture (REDCap)",
@@ -5556,29 +5587,24 @@
       "value": "Secure Firewall ASA Software and Cisco Secure FTD Software"
     },
     {
+      "id": "product:Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "kind": "product",
+      "value": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software"
+    },
+    {
+      "id": "product:Service Provider Console",
+      "kind": "product",
+      "value": "Service Provider Console"
+    },
+    {
       "id": "product:SiteGuard Server Edition",
       "kind": "product",
       "value": "SiteGuard Server Edition"
     },
     {
-      "id": "product:Software Center",
-      "kind": "product",
-      "value": "Software Center"
-    },
-    {
       "id": "product:SonicOS SSLVPN",
       "kind": "product",
       "value": "SonicOS SSLVPN"
-    },
-    {
-      "id": "product:Strapi",
-      "kind": "product",
-      "value": "Strapi"
-    },
-    {
-      "id": "product:Struts",
-      "kind": "product",
-      "value": "Struts"
     },
     {
       "id": "product:TYPO3 CMS",
@@ -5589,6 +5615,11 @@
       "id": "product:TeamCity",
       "kind": "product",
       "value": "TeamCity"
+    },
+    {
+      "id": "product:Tomcat",
+      "kind": "product",
+      "value": "Tomcat"
     },
     {
       "id": "product:UnrealIRCd",
@@ -5656,9 +5687,9 @@
       "value": "Xen Orchestra"
     },
     {
-      "id": "product:Zammad",
-      "kind": "product",
-      "value": "Zammad"
+      "id": "vendor:ADOdb",
+      "kind": "vendor",
+      "value": "ADOdb"
     },
     {
       "id": "vendor:Acronis",
@@ -5671,11 +5702,6 @@
       "value": "Adobe"
     },
     {
-      "id": "vendor:Ahsay",
-      "kind": "vendor",
-      "value": "Ahsay"
-    },
-    {
       "id": "vendor:Apache",
       "kind": "vendor",
       "value": "Apache"
@@ -5686,14 +5712,14 @@
       "value": "Apple"
     },
     {
+      "id": "vendor:Argo Project",
+      "kind": "vendor",
+      "value": "Argo Project"
+    },
+    {
       "id": "vendor:Arista",
       "kind": "vendor",
       "value": "Arista"
-    },
-    {
-      "id": "vendor:Atlassian",
-      "kind": "vendor",
-      "value": "Atlassian"
     },
     {
       "id": "vendor:Barracuda Networks",
@@ -5704,11 +5730,6 @@
       "id": "vendor:BerriAI",
       "kind": "vendor",
       "value": "BerriAI"
-    },
-    {
-      "id": "vendor:BeyondTrust",
-      "kind": "vendor",
-      "value": "BeyondTrust"
     },
     {
       "id": "vendor:Broadcom",
@@ -5726,9 +5747,9 @@
       "value": "Cisco"
     },
     {
-      "id": "vendor:Citrix",
+      "id": "vendor:Claris",
       "kind": "vendor",
-      "value": "Citrix"
+      "value": "Claris"
     },
     {
       "id": "vendor:Collabora",
@@ -5776,6 +5797,11 @@
       "value": "Google"
     },
     {
+      "id": "vendor:Grafana",
+      "kind": "vendor",
+      "value": "Grafana"
+    },
+    {
       "id": "vendor:Hewlett Packard Enterprise (HPE)",
       "kind": "vendor",
       "value": "Hewlett Packard Enterprise (HPE)"
@@ -5784,11 +5810,6 @@
       "id": "vendor:IBM",
       "kind": "vendor",
       "value": "IBM"
-    },
-    {
-      "id": "vendor:ISC",
-      "kind": "vendor",
-      "value": "ISC"
     },
     {
       "id": "vendor:Idunno",
@@ -5804,6 +5825,11 @@
       "id": "vendor:JetBrains",
       "kind": "vendor",
       "value": "JetBrains"
+    },
+    {
+      "id": "vendor:Liferay",
+      "kind": "vendor",
+      "value": "Liferay"
     },
     {
       "id": "vendor:Linux",
@@ -5881,11 +5907,6 @@
       "value": "Plex"
     },
     {
-      "id": "vendor:ProFTPD",
-      "kind": "vendor",
-      "value": "ProFTPD"
-    },
-    {
       "id": "vendor:Project MONAI",
       "kind": "vendor",
       "value": "Project MONAI"
@@ -5901,11 +5922,6 @@
       "value": "SAP"
     },
     {
-      "id": "vendor:Siemens",
-      "kind": "vendor",
-      "value": "Siemens"
-    },
-    {
       "id": "vendor:SignalWire",
       "kind": "vendor",
       "value": "SignalWire"
@@ -5914,11 +5930,6 @@
       "id": "vendor:SonicWall",
       "kind": "vendor",
       "value": "SonicWall"
-    },
-    {
-      "id": "vendor:Strapi",
-      "kind": "vendor",
-      "value": "Strapi"
     },
     {
       "id": "vendor:Synology",
@@ -5946,6 +5957,16 @@
       "value": "Vates"
     },
     {
+      "id": "vendor:Veeam",
+      "kind": "vendor",
+      "value": "Veeam"
+    },
+    {
+      "id": "vendor:Vercel",
+      "kind": "vendor",
+      "value": "Vercel"
+    },
+    {
       "id": "vendor:Vite",
       "kind": "vendor",
       "value": "Vite"
@@ -5956,9 +5977,9 @@
       "value": "WordPress"
     },
     {
-      "id": "vendor:Zammad GmbH",
+      "id": "vendor:Zyxel",
       "kind": "vendor",
-      "value": "Zammad GmbH"
+      "value": "Zyxel"
     }
   ],
   "schema": "edge.value.relationships.v0.1",
