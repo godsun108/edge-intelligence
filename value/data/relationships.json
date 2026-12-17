@@ -1712,6 +1712,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-133146",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-133146"
+        }
+      ],
+      "right": "product:PingAM",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-133146",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-133146"
+        }
+      ],
+      "right": "vendor:Ping Identity",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-133275",
       "observation_count": 1,
       "observations": [
@@ -2306,6 +2336,66 @@
         }
       ],
       "right": "vendor:Fortinet",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-151754",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-151754"
+        }
+      ],
+      "right": "product:Email Security Gateway (ESG)",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-151754",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-151754"
+        }
+      ],
+      "right": "vendor:Barracuda Networks",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-154269",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-154269"
+        }
+      ],
+      "right": "product:Core",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-154269",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-154269"
+        }
+      ],
+      "right": "vendor:Drupal",
       "sources": [
         "CISA KEV"
       ]
@@ -2912,96 +3002,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-96654",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96654"
-        }
-      ],
-      "right": "product:Media Server",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-96654",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96654"
-        }
-      ],
-      "right": "vendor:Plex",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-96655",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96655"
-        }
-      ],
-      "right": "product:Media Server",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-96655",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96655"
-        }
-      ],
-      "right": "vendor:Plex",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-96656",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96656"
-        }
-      ],
-      "right": "product:Media Server",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-96656",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96656"
-        }
-      ],
-      "right": "vendor:Plex",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2026-97229",
       "observation_count": 1,
       "observations": [
@@ -3349,8 +3349,12 @@
     {
       "independent_source_count": 1,
       "left": "product:Core",
-      "observation_count": 2,
+      "observation_count": 3,
       "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-154269"
+        },
         {
           "source": "CISA KEV",
           "source_id": "CVE-2026-136716"
@@ -3376,6 +3380,21 @@
         }
       ],
       "right": "vendor:Synology",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:Email Security Gateway (ESG)",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-151754"
+        }
+      ],
+      "right": "vendor:Barracuda Networks",
       "sources": [
         "CISA KEV"
       ]
@@ -3645,29 +3664,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:Media Server",
-      "observation_count": 3,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96656"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96655"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-96654"
-        }
-      ],
-      "right": "vendor:Plex",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "product:MiCollab",
       "observation_count": 5,
       "observations": [
@@ -3870,6 +3866,21 @@
         }
       ],
       "right": "vendor:PHP Group",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:PingAM",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-133146"
+        }
+      ],
+      "right": "vendor:Ping Identity",
       "sources": [
         "CISA KEV"
       ]
@@ -5082,6 +5093,11 @@
       "value": "CVE-2026-132224"
     },
     {
+      "id": "cve:CVE-2026-133146",
+      "kind": "cve",
+      "value": "CVE-2026-133146"
+    },
+    {
       "id": "cve:CVE-2026-133275",
       "kind": "cve",
       "value": "CVE-2026-133275"
@@ -5182,6 +5198,16 @@
       "value": "CVE-2026-147577"
     },
     {
+      "id": "cve:CVE-2026-151754",
+      "kind": "cve",
+      "value": "CVE-2026-151754"
+    },
+    {
+      "id": "cve:CVE-2026-154269",
+      "kind": "cve",
+      "value": "CVE-2026-154269"
+    },
+    {
       "id": "cve:CVE-2026-19868",
       "kind": "cve",
       "value": "CVE-2026-19868"
@@ -5280,21 +5306,6 @@
       "id": "cve:CVE-2026-90817",
       "kind": "cve",
       "value": "CVE-2026-90817"
-    },
-    {
-      "id": "cve:CVE-2026-96654",
-      "kind": "cve",
-      "value": "CVE-2026-96654"
-    },
-    {
-      "id": "cve:CVE-2026-96655",
-      "kind": "cve",
-      "value": "CVE-2026-96655"
-    },
-    {
-      "id": "cve:CVE-2026-96656",
-      "kind": "cve",
-      "value": "CVE-2026-96656"
     },
     {
       "id": "cve:CVE-2026-97229",
@@ -5412,6 +5423,11 @@
       "value": "DiskStation Manager (DSM)"
     },
     {
+      "id": "product:Email Security Gateway (ESG)",
+      "kind": "product",
+      "value": "Email Security Gateway (ESG)"
+    },
+    {
       "id": "product:Exchange Server",
       "kind": "product",
       "value": "Exchange Server"
@@ -5497,11 +5513,6 @@
       "value": "MailAssure"
     },
     {
-      "id": "product:Media Server",
-      "kind": "product",
-      "value": "Media Server"
-    },
-    {
       "id": "product:MiCollab",
       "kind": "product",
       "value": "MiCollab"
@@ -5550,6 +5561,11 @@
       "id": "product:PHP",
       "kind": "product",
       "value": "PHP"
+    },
+    {
+      "id": "product:PingAM",
+      "kind": "product",
+      "value": "PingAM"
     },
     {
       "id": "product:PingIDM",
@@ -5900,11 +5916,6 @@
       "id": "vendor:Ping Identity",
       "kind": "vendor",
       "value": "Ping Identity"
-    },
-    {
-      "id": "vendor:Plex",
-      "kind": "vendor",
-      "value": "Plex"
     },
     {
       "id": "vendor:Project MONAI",
