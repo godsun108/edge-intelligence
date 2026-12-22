@@ -2751,6 +2751,23 @@
     },
     {
       "corroborated": false,
+      "identifier": "CVE-2026-138442",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-138442",
+          "title": "CVE-2026-138442 \u2014 ServiceNow AI Platform Unsafe Reflection Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
       "identifier": "CVE-2026-139934",
       "independent_source_count": 1,
       "record_count": 1,
@@ -2845,6 +2862,23 @@
           "source_id": "CVE-2026-144435",
           "title": "CVE-2026-144435 \u2014 F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144435"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2026-145459",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-145459",
+          "title": "CVE-2026-145459 \u2014 Apple iOS and iPadOS SQL Injection Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459"
         }
       ],
       "sources": [
@@ -3210,23 +3244,6 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2026-41709",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-41709",
-          "title": "CVE-2026-41709 \u2014 Broadcom VMWare ESX Insufficient Logging Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-41709"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
       "identifier": "CVE-2026-52910",
       "independent_source_count": 1,
       "record_count": 1,
@@ -3287,23 +3304,6 @@
           "source_id": "CVE-2026-61500",
           "title": "CVE-2026-61500 \u2014 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-76418",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76418",
-          "title": "CVE-2026-76418 \u2014 Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-76418"
         }
       ],
       "sources": [

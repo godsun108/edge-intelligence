@@ -1862,6 +1862,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-138442",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-138442"
+        }
+      ],
+      "right": "product:ServiceNow AI Platform",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-138442",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-138442"
+        }
+      ],
+      "right": "vendor:ServiceNow",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-139934",
       "observation_count": 1,
       "observations": [
@@ -2036,6 +2066,36 @@
         }
       ],
       "right": "vendor:F5",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-145459",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-145459"
+        }
+      ],
+      "right": "product:iOS and iPadOS",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-145459",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-145459"
+        }
+      ],
+      "right": "vendor:Apple",
       "sources": [
         "CISA KEV"
       ]
@@ -2672,36 +2732,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-41709",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-41709"
-        }
-      ],
-      "right": "product:VMware ESX",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-41709",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-41709"
-        }
-      ],
-      "right": "vendor:Broadcom",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2026-52910",
       "observation_count": 1,
       "observations": [
@@ -2816,36 +2846,6 @@
         }
       ],
       "right": "vendor:Rejetto",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-76418",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76418"
-        }
-      ],
-      "right": "product:Secure Firewall ASA Software and Cisco Secure FTD Software",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-76418",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76418"
-        }
-      ],
-      "right": "vendor:Cisco",
       "sources": [
         "CISA KEV"
       ]
@@ -3953,21 +3953,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "product:Secure Firewall ASA Software and Cisco Secure FTD Software",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-76418"
-        }
-      ],
-      "right": "vendor:Cisco",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "product:Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
       "observation_count": 1,
       "observations": [
@@ -3996,6 +3981,21 @@
         }
       ],
       "right": "vendor:Veeam",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:ServiceNow AI Platform",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-138442"
+        }
+      ],
+      "right": "vendor:ServiceNow",
       "sources": [
         "CISA KEV"
       ]
@@ -4071,21 +4071,6 @@
         }
       ],
       "right": "vendor:UnrealIRCd",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:VMware ESX",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-41709"
-        }
-      ],
-      "right": "vendor:Broadcom",
       "sources": [
         "CISA KEV"
       ]
@@ -4240,6 +4225,21 @@
         }
       ],
       "right": "vendor:Vates",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:iOS and iPadOS",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-145459"
+        }
+      ],
+      "right": "vendor:Apple",
       "sources": [
         "CISA KEV"
       ]
@@ -5052,6 +5052,11 @@
       "value": "CVE-2026-136858"
     },
     {
+      "id": "cve:CVE-2026-138442",
+      "kind": "cve",
+      "value": "CVE-2026-138442"
+    },
+    {
       "id": "cve:CVE-2026-139934",
       "kind": "cve",
       "value": "CVE-2026-139934"
@@ -5080,6 +5085,11 @@
       "id": "cve:CVE-2026-144435",
       "kind": "cve",
       "value": "CVE-2026-144435"
+    },
+    {
+      "id": "cve:CVE-2026-145459",
+      "kind": "cve",
+      "value": "CVE-2026-145459"
     },
     {
       "id": "cve:CVE-2026-145693",
@@ -5187,11 +5197,6 @@
       "value": "CVE-2026-41225"
     },
     {
-      "id": "cve:CVE-2026-41709",
-      "kind": "cve",
-      "value": "CVE-2026-41709"
-    },
-    {
       "id": "cve:CVE-2026-52910",
       "kind": "cve",
       "value": "CVE-2026-52910"
@@ -5210,11 +5215,6 @@
       "id": "cve:CVE-2026-61500",
       "kind": "cve",
       "value": "CVE-2026-61500"
-    },
-    {
-      "id": "cve:CVE-2026-76418",
-      "kind": "cve",
-      "value": "CVE-2026-76418"
     },
     {
       "id": "cve:CVE-2026-76466",
@@ -5512,11 +5512,6 @@
       "value": "Secure Email Gateway"
     },
     {
-      "id": "product:Secure Firewall ASA Software and Cisco Secure FTD Software",
-      "kind": "product",
-      "value": "Secure Firewall ASA Software and Cisco Secure FTD Software"
-    },
-    {
       "id": "product:Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
       "kind": "product",
       "value": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software"
@@ -5525,6 +5520,11 @@
       "id": "product:Service Provider Console",
       "kind": "product",
       "value": "Service Provider Console"
+    },
+    {
+      "id": "product:ServiceNow AI Platform",
+      "kind": "product",
+      "value": "ServiceNow AI Platform"
     },
     {
       "id": "product:SonicOS SSLVPN",
@@ -5550,11 +5550,6 @@
       "id": "product:UnrealIRCd",
       "kind": "product",
       "value": "UnrealIRCd"
-    },
-    {
-      "id": "product:VMware ESX",
-      "kind": "product",
-      "value": "VMware ESX"
     },
     {
       "id": "product:VMware vCenter",
@@ -5605,6 +5600,11 @@
       "id": "product:Xen Orchestra",
       "kind": "product",
       "value": "Xen Orchestra"
+    },
+    {
+      "id": "product:iOS and iPadOS",
+      "kind": "product",
+      "value": "iOS and iPadOS"
     },
     {
       "id": "vendor:ADOdb",
@@ -5815,6 +5815,11 @@
       "id": "vendor:SAP",
       "kind": "vendor",
       "value": "SAP"
+    },
+    {
+      "id": "vendor:ServiceNow",
+      "kind": "vendor",
+      "value": "ServiceNow"
     },
     {
       "id": "vendor:SignalWire",
