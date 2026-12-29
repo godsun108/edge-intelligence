@@ -272,36 +272,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2024-27834",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2024-27834"
-        }
-      ],
-      "right": "product:Multiple Products",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2024-27834",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2024-27834"
-        }
-      ],
-      "right": "vendor:Apple",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2024-3157",
       "observation_count": 1,
       "observations": [
@@ -1046,36 +1016,6 @@
         }
       ],
       "right": "vendor:OpenBSD",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-123218",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-123218"
-        }
-      ],
-      "right": "product:Aspera Faspex",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-123218",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-123218"
-        }
-      ],
-      "right": "vendor:IBM",
       "sources": [
         "CISA KEV"
       ]
@@ -1862,6 +1802,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-139968",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-139968"
+        }
+      ],
+      "right": "product:Movable Type",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-139968",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-139968"
+        }
+      ],
+      "right": "vendor:Six Apart",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-140097",
       "observation_count": 1,
       "observations": [
@@ -2432,6 +2402,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-152654",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-152654"
+        }
+      ],
+      "right": "product:SMA1000 Appliances",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-152654",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-152654"
+        }
+      ],
+      "right": "vendor:SonicWall",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-154269",
       "observation_count": 1,
       "observations": [
@@ -2552,6 +2552,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-155261",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-155261"
+        }
+      ],
+      "right": "product:Rocket Terminal Emulator",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-155261",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-155261"
+        }
+      ],
+      "right": "vendor:Rocket Software",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-156441",
       "observation_count": 1,
       "observations": [
@@ -2606,36 +2636,6 @@
         }
       ],
       "right": "vendor:Quantum",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-19868",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-19868"
-        }
-      ],
-      "right": "product:SonicOS SSLVPN",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-19868",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-19868"
-        }
-      ],
-      "right": "vendor:SonicWall",
       "sources": [
         "CISA KEV"
       ]
@@ -3147,21 +3147,6 @@
         }
       ],
       "right": "vendor:Argo Project",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:Aspera Faspex",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-123218"
-        }
-      ],
-      "right": "vendor:IBM",
       "sources": [
         "CISA KEV"
       ]
@@ -3683,8 +3668,12 @@
     {
       "independent_source_count": 1,
       "left": "product:Movable Type",
-      "observation_count": 2,
+      "observation_count": 3,
       "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-139968"
+        },
         {
           "source": "CISA KEV",
           "source_id": "CVE-2026-125615"
@@ -3717,7 +3706,7 @@
     {
       "independent_source_count": 1,
       "left": "product:Multiple Products",
-      "observation_count": 3,
+      "observation_count": 2,
       "observations": [
         {
           "source": "CISA KEV",
@@ -3726,10 +3715,6 @@
         {
           "source": "CISA KEV",
           "source_id": "CVE-2022-26771"
-        },
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2024-27834"
         }
       ],
       "right": "vendor:Apple",
@@ -3927,6 +3912,21 @@
     },
     {
       "independent_source_count": 1,
+      "left": "product:Rocket Terminal Emulator",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-155261"
+        }
+      ],
+      "right": "vendor:Rocket Software",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "product:Roller",
       "observation_count": 1,
       "observations": [
@@ -3936,6 +3936,21 @@
         }
       ],
       "right": "vendor:Apache",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:SMA1000 Appliances",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-152654"
+        }
+      ],
+      "right": "vendor:SonicWall",
       "sources": [
         "CISA KEV"
       ]
@@ -4000,21 +4015,6 @@
         }
       ],
       "right": "vendor:ServiceNow",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:SonicOS SSLVPN",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-19868"
-        }
-      ],
-      "right": "vendor:SonicWall",
       "sources": [
         "CISA KEV"
       ]
@@ -4776,11 +4776,6 @@
       "value": "CVE-2024-25608"
     },
     {
-      "id": "cve:CVE-2024-27834",
-      "kind": "cve",
-      "value": "CVE-2024-27834"
-    },
-    {
       "id": "cve:CVE-2024-3157",
       "kind": "cve",
       "value": "CVE-2024-3157"
@@ -4904,11 +4899,6 @@
       "id": "cve:CVE-2026-123158",
       "kind": "cve",
       "value": "CVE-2026-123158"
-    },
-    {
-      "id": "cve:CVE-2026-123218",
-      "kind": "cve",
-      "value": "CVE-2026-123218"
     },
     {
       "id": "cve:CVE-2026-123890",
@@ -5041,6 +5031,11 @@
       "value": "CVE-2026-139934"
     },
     {
+      "id": "cve:CVE-2026-139968",
+      "kind": "cve",
+      "value": "CVE-2026-139968"
+    },
+    {
       "id": "cve:CVE-2026-140097",
       "kind": "cve",
       "value": "CVE-2026-140097"
@@ -5136,6 +5131,11 @@
       "value": "CVE-2026-152079"
     },
     {
+      "id": "cve:CVE-2026-152654",
+      "kind": "cve",
+      "value": "CVE-2026-152654"
+    },
+    {
       "id": "cve:CVE-2026-154269",
       "kind": "cve",
       "value": "CVE-2026-154269"
@@ -5156,6 +5156,11 @@
       "value": "CVE-2026-155117"
     },
     {
+      "id": "cve:CVE-2026-155261",
+      "kind": "cve",
+      "value": "CVE-2026-155261"
+    },
+    {
       "id": "cve:CVE-2026-156441",
       "kind": "cve",
       "value": "CVE-2026-156441"
@@ -5164,11 +5169,6 @@
       "id": "cve:CVE-2026-156442",
       "kind": "cve",
       "value": "CVE-2026-156442"
-    },
-    {
-      "id": "cve:CVE-2026-19868",
-      "kind": "cve",
-      "value": "CVE-2026-19868"
     },
     {
       "id": "cve:CVE-2026-20320",
@@ -5269,11 +5269,6 @@
       "id": "product:Argo CD",
       "kind": "product",
       "value": "Argo CD"
-    },
-    {
-      "id": "product:Aspera Faspex",
-      "kind": "product",
-      "value": "Aspera Faspex"
     },
     {
       "id": "product:Axis",
@@ -5491,9 +5486,19 @@
       "value": "Research Electronic Data Capture (REDCap)"
     },
     {
+      "id": "product:Rocket Terminal Emulator",
+      "kind": "product",
+      "value": "Rocket Terminal Emulator"
+    },
+    {
       "id": "product:Roller",
       "kind": "product",
       "value": "Roller"
+    },
+    {
+      "id": "product:SMA1000 Appliances",
+      "kind": "product",
+      "value": "SMA1000 Appliances"
     },
     {
       "id": "product:Secure Email Gateway",
@@ -5514,11 +5519,6 @@
       "id": "product:ServiceNow AI Platform",
       "kind": "product",
       "value": "ServiceNow AI Platform"
-    },
-    {
-      "id": "product:SonicOS SSLVPN",
-      "kind": "product",
-      "value": "SonicOS SSLVPN"
     },
     {
       "id": "product:TYPO3 CMS",
@@ -5691,11 +5691,6 @@
       "value": "Hewlett Packard Enterprise (HPE)"
     },
     {
-      "id": "vendor:IBM",
-      "kind": "vendor",
-      "value": "IBM"
-    },
-    {
       "id": "vendor:Idunno",
       "kind": "vendor",
       "value": "Idunno"
@@ -5789,6 +5784,11 @@
       "id": "vendor:Rejetto",
       "kind": "vendor",
       "value": "Rejetto"
+    },
+    {
+      "id": "vendor:Rocket Software",
+      "kind": "vendor",
+      "value": "Rocket Software"
     },
     {
       "id": "vendor:SAP",

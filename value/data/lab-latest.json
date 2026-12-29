@@ -10,8 +10,8 @@
       "CISA KEV:CVE-2023-45648",
       "CISA KEV:CVE-2024-10441",
       "CISA KEV:CVE-2024-25608",
-      "CISA KEV:CVE-2024-27834",
-      "CISA KEV:CVE-2024-3157"
+      "CISA KEV:CVE-2024-3157",
+      "CISA KEV:CVE-2024-37152"
     ],
     "newest_first": [
       "Federal Register:2026-26380",
@@ -34,22 +34,22 @@
       "CISA KEV:CVE-2023-45648",
       "CISA KEV:CVE-2024-10441",
       "CISA KEV:CVE-2024-25608",
-      "CISA KEV:CVE-2024-27834",
-      "CISA KEV:CVE-2024-3157"
+      "CISA KEV:CVE-2024-3157",
+      "CISA KEV:CVE-2024-37152"
     ]
   },
   "candidate_count": 500,
   "candidates": [
     {
       "factors": {
-        "actionability": 0.1,
-        "consequence": 0.15,
+        "actionability": 0.3,
+        "consequence": 0.75,
         "novelty": 1.0,
-        "relevance": 0.84,
+        "relevance": 0.12,
         "reliability": 0.85,
-        "time_advantage": 0.15
+        "time_advantage": 0.85
       },
-      "id": "Grants.gov:360091",
+      "id": "CISA KEV:CVE-2026-139968",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.0,
@@ -58,9 +58,55 @@
         "uncertainty": 0.1
       },
       "penalty_multiplier": 0.935,
-      "positive_signal": 0.5253,
+      "positive_signal": 0.5929,
       "reliability_gate": 0.8875,
-      "value_score": 43.59,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-152654",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-155261",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
       "version": "edge.value.v0.1"
     },
     {
@@ -349,29 +395,6 @@
         "time_advantage": 0.6
       },
       "id": "CISA KEV:CVE-2024-10441",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.75,
-        "manipulation_risk": 0.05,
-        "noise": 0.1,
-        "uncertainty": 0.1
-      },
-      "penalty_multiplier": 0.7475,
-      "positive_signal": 0.399,
-      "reliability_gate": 0.8875,
-      "value_score": 26.47,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.3,
-        "consequence": 0.75,
-        "novelty": 0.05,
-        "relevance": 0.0,
-        "reliability": 0.85,
-        "time_advantage": 0.6
-      },
-      "id": "CISA KEV:CVE-2024-27834",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.75,
@@ -878,29 +901,6 @@
         "time_advantage": 0.6
       },
       "id": "CISA KEV:CVE-2026-123158",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.75,
-        "manipulation_risk": 0.05,
-        "noise": 0.1,
-        "uncertainty": 0.1
-      },
-      "penalty_multiplier": 0.7475,
-      "positive_signal": 0.399,
-      "reliability_gate": 0.8875,
-      "value_score": 26.47,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.3,
-        "consequence": 0.75,
-        "novelty": 0.05,
-        "relevance": 0.0,
-        "reliability": 0.85,
-        "time_advantage": 0.6
-      },
-      "id": "CISA KEV:CVE-2026-123218",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.75,
@@ -2028,29 +2028,6 @@
         "time_advantage": 0.6
       },
       "id": "CISA KEV:CVE-2026-156442",
-      "meaning": "attention_priority_only",
-      "penalties": {
-        "duplication": 0.75,
-        "manipulation_risk": 0.05,
-        "noise": 0.1,
-        "uncertainty": 0.1
-      },
-      "penalty_multiplier": 0.7475,
-      "positive_signal": 0.399,
-      "reliability_gate": 0.8875,
-      "value_score": 26.47,
-      "version": "edge.value.v0.1"
-    },
-    {
-      "factors": {
-        "actionability": 0.3,
-        "consequence": 0.75,
-        "novelty": 0.05,
-        "relevance": 0.0,
-        "reliability": 0.85,
-        "time_advantage": 0.6
-      },
-      "id": "CISA KEV:CVE-2026-19868",
       "meaning": "attention_priority_only",
       "penalties": {
         "duplication": 0.75,
@@ -6949,6 +6926,29 @@
         "reliability": 0.85,
         "time_advantage": 0.15
       },
+      "id": "Grants.gov:360091",
+      "meaning": "attention_priority_only",
+      "penalties": {
+        "duplication": 0.75,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.7475,
+      "positive_signal": 0.198,
+      "reliability_gate": 0.8875,
+      "value_score": 13.14,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "factors": {
+        "actionability": 0.1,
+        "consequence": 0.15,
+        "novelty": 0.05,
+        "relevance": 0.0,
+        "reliability": 0.85,
+        "time_advantage": 0.15
+      },
       "id": "NASA EONET:EONET_24963",
       "meaning": "attention_priority_only",
       "penalties": {
@@ -11541,7 +11541,7 @@
       "version": "edge.value.v0.1"
     }
   ],
-  "generated_at": "2026-12-28T17:53:31.898619+00:00",
+  "generated_at": "2026-12-29T01:57:16.057321+00:00",
   "input_schema": "edge.radar.snapshot.v1",
   "rules": {
     "no_final_test_tuning": true,
@@ -11551,7 +11551,11 @@
   },
   "schema": "edge.value.lab.freeze.v0.1",
   "semantics": "prospective measurement artifact; not an attention queue or instruction",
-  "value_selected": [],
+  "value_selected": [
+    "CISA KEV:CVE-2026-139968",
+    "CISA KEV:CVE-2026-152654",
+    "CISA KEV:CVE-2026-155261"
+  ],
   "value_threshold": 45.0,
   "value_version": "edge.value.v0.1"
 }
