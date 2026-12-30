@@ -2105,15 +2105,15 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2026-111560",
+      "identifier": "CVE-2026-107101",
       "independent_source_count": 1,
       "record_count": 1,
       "records": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-111560",
-          "title": "CVE-2026-111560 \u2014 Barracuda Networks Multiple Products OS Command Injection Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-111560"
+          "source_id": "CVE-2026-107101",
+          "title": "CVE-2026-107101 \u2014 Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107101"
         }
       ],
       "sources": [
@@ -2122,66 +2122,15 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2026-111793",
+      "identifier": "CVE-2026-107105",
       "independent_source_count": 1,
       "record_count": 1,
       "records": [
         {
           "source": "CISA KEV",
-          "source_id": "CVE-2026-111793",
-          "title": "CVE-2026-111793 \u2014 Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-111793"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-114713",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-114713",
-          "title": "CVE-2026-114713 \u2014 UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-114713"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-115731",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-115731",
-          "title": "CVE-2026-115731 \u2014 Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-115731"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-116606",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-116606",
-          "title": "CVE-2026-116606 \u2014 Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-116606"
+          "source_id": "CVE-2026-107105",
+          "title": "CVE-2026-107105 \u2014 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105"
         }
       ],
       "sources": [
@@ -2224,23 +2173,6 @@
     },
     {
       "corroborated": false,
-      "identifier": "CVE-2026-123039",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-123039",
-          "title": "CVE-2026-123039 \u2014 Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123039"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
       "identifier": "CVE-2026-123890",
       "independent_source_count": 1,
       "record_count": 1,
@@ -2267,23 +2199,6 @@
           "source_id": "CVE-2026-123903",
           "title": "CVE-2026-123903 \u2014 Broadcom VMware vCenter Server Improper Authentication Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-124194",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-124194",
-          "title": "CVE-2026-124194 \u2014 Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-124194"
         }
       ],
       "sources": [
@@ -2573,6 +2488,23 @@
           "source_id": "CVE-2026-133968",
           "title": "CVE-2026-133968 \u2014 Project MONAI MONAI Label Path Traversal Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133968"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2026-13403",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-13403",
+          "title": "CVE-2026-13403 \u2014 Trellix HX Console Server-Side Request Forgery Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-13403"
         }
       ],
       "sources": [
@@ -2972,6 +2904,23 @@
     },
     {
       "corroborated": false,
+      "identifier": "CVE-2026-149566",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-149566",
+          "title": "CVE-2026-149566 \u2014 Broadcom VMware vCenter OS Command Injection Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
       "identifier": "CVE-2026-151754",
       "independent_source_count": 1,
       "record_count": 1,
@@ -3159,6 +3108,57 @@
     },
     {
       "corroborated": false,
+      "identifier": "CVE-2026-160616",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-160616",
+          "title": "CVE-2026-160616 \u2014 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160616"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2026-160618",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-160618",
+          "title": "CVE-2026-160618 \u2014 PaperCut MF External Control of File Name or Path Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160618"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2026-160619",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-160619",
+          "title": "CVE-2026-160619 \u2014 PaperCut MF Deserialization of Untrusted Data Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160619"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
       "identifier": "CVE-2026-161211",
       "independent_source_count": 1,
       "record_count": 1,
@@ -3168,23 +3168,6 @@
           "source_id": "CVE-2026-161211",
           "title": "CVE-2026-161211 \u2014 Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211"
-        }
-      ],
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "corroborated": false,
-      "identifier": "CVE-2026-20320",
-      "independent_source_count": 1,
-      "record_count": 1,
-      "records": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-20320",
-          "title": "CVE-2026-20320 \u2014 Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-20320"
         }
       ],
       "sources": [
@@ -3406,6 +3389,23 @@
           "source_id": "CVE-2026-90817",
           "title": "CVE-2026-90817 \u2014 Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-90817"
+        }
+      ],
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "corroborated": false,
+      "identifier": "CVE-2026-94182",
+      "independent_source_count": 1,
+      "record_count": 1,
+      "records": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-94182",
+          "title": "CVE-2026-94182 \u2014 PaperCut NG/MF Weak Authentication Vulnerability",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-94182"
         }
       ],
       "sources": [

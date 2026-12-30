@@ -1,13 +1,430 @@
 {
   "attention_budget": 10,
-  "eligible": 0,
+  "eligible": 8,
   "evaluated": 500,
-  "input_generated_at": "2026-12-30T15:15:19.147186+00:00",
+  "input_generated_at": "2026-12-30T21:27:22.450719+00:00",
   "input_schema": "edge.radar.snapshot.v1",
-  "items": [],
+  "items": [
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "3 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-107101",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-30",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-30T21:27:22.450719+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-107101",
+        "title": "CVE-2026-107101 \u2014 Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107101"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "3 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-107105",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-30",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-30T21:27:22.450719+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-107105",
+        "title": "CVE-2026-107105 \u2014 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-107105"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "3 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-13403",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-30",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-30T21:27:22.450719+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-13403",
+        "title": "CVE-2026-13403 \u2014 Trellix HX Console Server-Side Request Forgery Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-13403"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "3 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-149566",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-30",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-30T21:27:22.450719+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-149566",
+        "title": "CVE-2026-149566 \u2014 Broadcom VMware vCenter OS Command Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "3 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-160619",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-30",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-30T21:27:22.450719+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-160619",
+        "title": "CVE-2026-160619 \u2014 PaperCut MF Deserialization of Untrusted Data Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160619"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "3 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.85
+      },
+      "id": "CISA KEV:CVE-2026-94182",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-30",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-30T21:27:22.450719+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-94182",
+        "title": "CVE-2026-94182 \u2014 PaperCut NG/MF Weak Authentication Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-94182"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5929,
+      "reliability_gate": 0.8875,
+      "value_score": 49.2,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "14 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.6
+      },
+      "id": "CISA KEV:CVE-2026-160616",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-30",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-30T21:27:22.450719+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-160616",
+        "title": "CVE-2026-160616 \u2014 PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160616"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5679,
+      "reliability_gate": 0.8875,
+      "value_score": 47.13,
+      "version": "edge.value.v0.1"
+    },
+    {
+      "derivation_reasons": {
+        "actionability": [
+          "CISA publishes required remediation action; asset applicability not inferred"
+        ],
+        "consequence": [
+          "CISA catalog states exploitation in the wild; local applicability not inferred"
+        ],
+        "novelty": [
+          "RADAR change=new"
+        ],
+        "relevance": [
+          "mapped from explicit RADAR rule score"
+        ],
+        "reliability": [
+          "known primary/public source: CISA KEV"
+        ],
+        "time_advantage": [
+          "14 days until CISA due date"
+        ]
+      },
+      "factors": {
+        "actionability": 0.3,
+        "consequence": 0.75,
+        "novelty": 1.0,
+        "relevance": 0.12,
+        "reliability": 0.85,
+        "time_advantage": 0.6
+      },
+      "id": "CISA KEV:CVE-2026-160618",
+      "meaning": "attention_priority_only",
+      "observation": {
+        "observed_at": "2026-12-30",
+        "radar_change": "new",
+        "retrieved_at": "2026-12-30T21:27:22.450719+00:00",
+        "source": "CISA KEV",
+        "source_id": "CVE-2026-160618",
+        "title": "CVE-2026-160618 \u2014 PaperCut MF External Control of File Name or Path Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-160618"
+      },
+      "penalties": {
+        "duplication": 0.0,
+        "manipulation_risk": 0.05,
+        "noise": 0.1,
+        "uncertainty": 0.1
+      },
+      "penalty_multiplier": 0.935,
+      "positive_signal": 0.5679,
+      "reliability_gate": 0.8875,
+      "value_score": 47.13,
+      "version": "edge.value.v0.1"
+    }
+  ],
   "schema": "edge.value.queue.v0.1",
   "semantics": "machine-derived attention queue; human verification required",
-  "state": "NO_SIGNAL",
+  "state": "SIGNAL",
   "suppressed_above_threshold": 0,
   "threshold": 45.0
 }
