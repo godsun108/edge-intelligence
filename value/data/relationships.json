@@ -2582,6 +2582,36 @@
     },
     {
       "independent_source_count": 1,
+      "left": "cve:CVE-2026-160777",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-160777"
+        }
+      ],
+      "right": "product:HaloPSA",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "cve:CVE-2026-160777",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-160777"
+        }
+      ],
+      "right": "vendor:Halo Service Solutions",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
       "left": "cve:CVE-2026-161211",
       "observation_count": 1,
       "observations": [
@@ -2942,36 +2972,6 @@
     },
     {
       "independent_source_count": 1,
-      "left": "cve:CVE-2026-90436",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-90436"
-        }
-      ],
-      "right": "product:Axis",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "cve:CVE-2026-90436",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-90436"
-        }
-      ],
-      "right": "vendor:Apache",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
       "left": "cve:CVE-2026-90817",
       "observation_count": 1,
       "observations": [
@@ -3147,21 +3147,6 @@
         }
       ],
       "right": "vendor:Argo Project",
-      "sources": [
-        "CISA KEV"
-      ]
-    },
-    {
-      "independent_source_count": 1,
-      "left": "product:Axis",
-      "observation_count": 1,
-      "observations": [
-        {
-          "source": "CISA KEV",
-          "source_id": "CVE-2026-90436"
-        }
-      ],
-      "right": "vendor:Apache",
       "sources": [
         "CISA KEV"
       ]
@@ -3478,6 +3463,21 @@
         }
       ],
       "right": "vendor:Apache",
+      "sources": [
+        "CISA KEV"
+      ]
+    },
+    {
+      "independent_source_count": 1,
+      "left": "product:HaloPSA",
+      "observation_count": 1,
+      "observations": [
+        {
+          "source": "CISA KEV",
+          "source_id": "CVE-2026-160777"
+        }
+      ],
+      "right": "vendor:Halo Service Solutions",
       "sources": [
         "CISA KEV"
       ]
@@ -5128,6 +5128,11 @@
       "value": "CVE-2026-160619"
     },
     {
+      "id": "cve:CVE-2026-160777",
+      "kind": "cve",
+      "value": "CVE-2026-160777"
+    },
+    {
       "id": "cve:CVE-2026-161211",
       "kind": "cve",
       "value": "CVE-2026-161211"
@@ -5188,11 +5193,6 @@
       "value": "CVE-2026-87887"
     },
     {
-      "id": "cve:CVE-2026-90436",
-      "kind": "cve",
-      "value": "CVE-2026-90436"
-    },
-    {
       "id": "cve:CVE-2026-90817",
       "kind": "cve",
       "value": "CVE-2026-90817"
@@ -5236,11 +5236,6 @@
       "id": "product:Argo CD",
       "kind": "product",
       "value": "Argo CD"
-    },
-    {
-      "id": "product:Axis",
-      "kind": "product",
-      "value": "Axis"
     },
     {
       "id": "product:Azure API Management (APIM)",
@@ -5341,6 +5336,11 @@
       "id": "product:HTTP Server",
       "kind": "product",
       "value": "HTTP Server"
+    },
+    {
+      "id": "product:HaloPSA",
+      "kind": "product",
+      "value": "HaloPSA"
     },
     {
       "id": "product:Juniper Session Smart Conductor and Session Smart Router",
@@ -5646,6 +5646,11 @@
       "id": "vendor:Grafana",
       "kind": "vendor",
       "value": "Grafana"
+    },
+    {
+      "id": "vendor:Halo Service Solutions",
+      "kind": "vendor",
+      "value": "Halo Service Solutions"
     },
     {
       "id": "vendor:Hewlett Packard Enterprise (HPE)",
